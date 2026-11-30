@@ -1,0 +1,37 @@
+features,task,model,group,n,metric,value,ci_low,ci_high,n_cases,AUPRC,bias(pred-true),note
+all_days,sleep_disorder,Logistic/Linear,ALL,163,AUROC,0.551,0.442,0.665,37.0,0.321,,
+all_days,sleep_disorder,Logistic/Linear,T0 phone-only,20,AUROC,0.745,0.222,1.0,3.0,0.622,,
+all_days,sleep_disorder,Logistic/Linear,T1 Apple Watch,143,AUROC,0.528,0.408,0.644,34.0,0.322,,
+all_days,sleep_disorder,XGBoost,ALL,163,AUROC,0.615,0.509,0.712,37.0,0.304,,
+all_days,sleep_disorder,XGBoost,T0 phone-only,20,AUROC,0.255,0.0,0.789,3.0,0.152,,
+all_days,sleep_disorder,XGBoost,T1 Apple Watch,143,AUROC,0.638,0.534,0.734,34.0,0.323,,
+all_days,age,Logistic/Linear,ALL,187,MAE,12.452,10.766,14.415,,,0.66,
+all_days,age,Logistic/Linear,T0 phone-only,22,MAE,15.717,9.267,24.981,,,-6.07,
+all_days,age,Logistic/Linear,T1 Apple Watch,165,MAE,12.017,10.493,13.932,,,1.56,
+all_days,age,XGBoost,ALL,187,MAE,11.198,10.134,12.495,,,-0.05,
+all_days,age,XGBoost,T0 phone-only,22,MAE,13.219,8.553,18.083,,,-1.83,
+all_days,age,XGBoost,T1 Apple Watch,165,MAE,10.929,9.715,12.232,,,0.18,
+all_days,systolic_bp,Logistic/Linear,ALL,71,MAE,11.292,9.598,13.157,,,0.59,
+all_days,systolic_bp,Logistic/Linear,T0 phone-only,8,MAE,13.067,5.727,21.355,,,0.7,
+all_days,systolic_bp,Logistic/Linear,T1 Apple Watch,63,MAE,11.067,9.118,12.924,,,0.58,
+all_days,systolic_bp,XGBoost,ALL,71,MAE,10.476,8.591,12.349,,,0.3,
+all_days,systolic_bp,XGBoost,T0 phone-only,8,MAE,12.41,6.032,19.507,,,-1.22,
+all_days,systolic_bp,XGBoost,T1 Apple Watch,63,MAE,10.231,8.354,12.399,,,0.49,
+ge10_watch_hours,sleep_disorder,Logistic/Linear,ALL,137,AUROC,0.546,0.431,0.667,34.0,0.325,,
+ge10_watch_hours,sleep_disorder,Logistic/Linear,T0 phone-only,0,AUROC,,,,,,,too few participants/cases
+ge10_watch_hours,sleep_disorder,Logistic/Linear,T1 Apple Watch,137,AUROC,0.546,0.433,0.658,34.0,0.325,,
+ge10_watch_hours,sleep_disorder,XGBoost,ALL,137,AUROC,0.625,0.524,0.723,34.0,0.34,,
+ge10_watch_hours,sleep_disorder,XGBoost,T0 phone-only,0,AUROC,,,,,,,too few participants/cases
+ge10_watch_hours,sleep_disorder,XGBoost,T1 Apple Watch,137,AUROC,0.625,0.513,0.722,34.0,0.34,,
+ge10_watch_hours,age,Logistic/Linear,ALL,153,MAE,11.923,10.586,13.393,,,0.73,
+ge10_watch_hours,age,Logistic/Linear,T0 phone-only,0,MAE,,,,,,,too few participants/cases
+ge10_watch_hours,age,Logistic/Linear,T1 Apple Watch,153,MAE,11.923,10.549,13.222,,,0.73,
+ge10_watch_hours,age,XGBoost,ALL,153,MAE,11.189,9.908,12.54,,,-0.01,
+ge10_watch_hours,age,XGBoost,T0 phone-only,0,MAE,,,,,,,too few participants/cases
+ge10_watch_hours,age,XGBoost,T1 Apple Watch,153,MAE,11.189,10.005,12.575,,,-0.01,
+ge10_watch_hours,systolic_bp,Logistic/Linear,ALL,61,MAE,11.06,9.023,13.361,,,1.25,
+ge10_watch_hours,systolic_bp,Logistic/Linear,T0 phone-only,0,MAE,,,,,,,too few participants/cases
+ge10_watch_hours,systolic_bp,Logistic/Linear,T1 Apple Watch,61,MAE,11.06,8.996,13.202,,,1.25,
+ge10_watch_hours,systolic_bp,XGBoost,ALL,61,MAE,10.597,8.699,12.591,,,0.46,
+ge10_watch_hours,systolic_bp,XGBoost,T0 phone-only,0,MAE,,,,,,,too few participants/cases
+ge10_watch_hours,systolic_bp,XGBoost,T1 Apple Watch,61,MAE,10.597,8.68,12.582,,,0.46,

@@ -1,0 +1,13 @@
+level,variable,T0 phone-only,T1 Apple Watch
+Female,sex,20.0,19.3
+Male,sex,80.0,80.7
+40-59,age_group,43.9,35.1
+60+,age_group,19.5,14.7
+<40,age_group,36.6,50.2
+< college grad,education,66.7,67.5
+college grad+,education,33.3,32.5
+Morbid Obesity,bmi_cat,9.4,4.7
+Normal weight,bmi_cat,34.4,31.6
+Obesity,bmi_cat,21.9,23.9
+Overweight,bmi_cat,31.2,34.6
+Underweight,bmi_cat,3.1,5.1

@@ -1,0 +1,7 @@
+rule,tier,pct_days_kept,pct_participants_kept(>=3 days)
+keep all days,T0 phone-only,100.0,53.7
+keep all days,T1 Apple Watch,100.0,67.1
+>=10 watch-hours/day,T0 phone-only,0.0,0.0
+>=10 watch-hours/day,T1 Apple Watch,94.7,62.2
+>=16 watch-hours/day,T0 phone-only,0.0,0.0
+>=16 watch-hours/day,T1 Apple Watch,94.7,62.2
