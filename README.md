@@ -4,7 +4,7 @@
 
 > Wearable health models are built on data from the best-equipped users but used by everyone. We measure how much prediction performance drops when the *same people* have lower-quality device data, and what drives that drop.
 
-**Status:** Proposal stage (draft dated Nov 1, 2026). See [Timeline](#timeline) for upcoming milestones and [`docs/ASSIGNMENT.md`](docs/ASSIGNMENT.md) for the course assignment.
+**Status (Nov 30, 2026):** Q0 complete on the full OpenMHC release ([results](docs/Q0_RESULTS.md)); go/no-go baseline done ([demographics vs wearables](docs/GO_NOGO.md)); Q1–Q3 in progress. See [Timeline](#timeline) for upcoming milestones and [`docs/ASSIGNMENT.md`](docs/ASSIGNMENT.md) for the course assignment.
 
 ---
 
@@ -14,6 +14,7 @@
 
 | | Question |
 | --- | --- |
+| **Q0** | Before any model is trained: how does data quality (wear time, missingness, sensor coverage) differ across device types and demographic groups? Do OpenMHC's Apple users replicate the wear-time disparities [Hurwitz et al.](https://www.medrxiv.org/content/10.64898/2026.03.06.26347799v1) found in All of Us Fitbit users? |
 | **Q1** | How large is the performance gap between high- and low-quality device tiers, and in which tasks is it largest? |
 | **Q2** | What drives the gap: missing watch channels, battery-driven gaps, or fewer hours worn? |
 | **Q3** | Do some models have narrower or wider performance gaps than others? |
@@ -44,6 +45,15 @@
 | **Age** | 5,767 | **Positive control.** Exact label, strong signal | r 0.28 → 0.59 |
 
 ## Method
+
+### Q0: Data quality before modeling
+
+We describe data quality across the real OpenMHC population before training any model. This tests whether the users behind lower-quality data are a different population, which is the premise of the inequity concern.
+
+- **Metrics:** for comparability with Hurwitz et al. we use the same definitions. **Percent of days worn** is days with step data divided by days between the first and last record. **Daily wear hours** counts hours with non-zero steps. Participants need at least 30 days of data. We also measure what OpenMHC adds: watch vs. phone-only coverage, per-channel missingness, and overnight (charging) gaps.
+- **Groups:** device model and generation, crossed with age, sex, race/ethnicity, and income and education where OpenMHC reports them.
+- **Analysis:** regress each metric on demographics and device. Then check whether standard compliance filters (≥10 h of wear per day) drop more data from some groups than others, as Hurwitz et al. found for depression.
+- **Link to Q1–Q3:** the real device-group differences measured here also set the degradation parameters for the simulated tiers below.
 
 ### Simulated device tiers
 
@@ -84,7 +94,7 @@ For **Q2**, each Tier 2–4 change is also applied **on its own** to isolate its
 | --- | --- |
 | Nov 1–6 | Request OpenMHC access; submit progress report |
 | Nov 7–16 | Reproduce published baselines; **go/no-go check** (full vs. phone-only vs. demographics-only on sleep disorder) |
-| Nov 17–26 | Profile device tiers; run all tiers × tasks × models; compute LSM-2 embeddings |
+| Nov 17–26 | Q0 data-quality analysis and device-tier profiling; run all tiers × tasks × models; compute LSM-2 embeddings |
 | Nov 27–Dec 2 | Figures and write-up; Gemini only if the core analysis is done |
 | **Dec 3** | Final write-up due (6 pages max) |
 | **Dec 4** | In-class poster session |
@@ -101,17 +111,21 @@ For **Q2**, each Tier 2–4 change is also applied **on its own** to isolate its
 
 ```
 .
-├── README.md            # This file: project overview
-└── docs/
-    └── ASSIGNMENT.md    # CPH 100 final project assignment and grading criteria
+├── README.md                 # This file: project overview
+├── docs/
+│   ├── ASSIGNMENT.md         # CPH 100 assignment and grading criteria
+│   ├── DATA_ACCESS.md        # How to get OpenMHC; data-use rules
+│   ├── Q0_PLAN.md            # Q0 methods
+│   ├── Q0_RESULTS.md         # Q0 findings (full release)
+│   └── GO_NOGO.md            # Demographics-only vs wearable baselines
+├── src/
+│   ├── q0/                   # Q0 pipeline: config, HDF5 extraction, cohort, metrics, stats, plots
+│   └── baselines/            # OpenMHC Linear features + demographics-vs-wearable comparison
+├── notebooks/                # Q0 analyses 01-07 (outputs from the full release)
+└── results/                  # Aggregate tables and figures only (no participant-level data)
+    ├── q0/full/              # Full release: tables/, figures/, writeup_figures/
+    ├── q0/xs/                # XS pilot
+    └── baselines/full/       # Go/no-go results
 ```
 
-*Planned additions as the project progresses: `src/` (degradation and modeling code), `notebooks/` (exploration and figures), `results/`.*
-
-## References
-
-1. Schuetz et al. [OpenMHC](https://arxiv.org/html/2607.16235v2). 2026.
-2. Xu et al. [LSM-2](https://arxiv.org/html/2506.05321v1). 2025.
-3. [Data Quality Degradation on Prediction Models](https://doi.org/10.2196/40524). *JMIR Cardio*.
-4. Luan et al. [Wearable Missingness as a Behavioral Signal](https://openreview.net/forum?id=ElrHD8t4I4). ICML SD4H 2026.
-5. Merrill et al. [Homekit2020](https://proceedings.mlr.press/v209/merrill23b.html). *(fallback dataset)*
+**Reproducing:** install OpenMHC per `docs/DATA_ACCESS.md`, then `MHC_VERSION=full python -m src.q0.extract`, execute `notebooks/01`–`07`, and run `MHC_VERSION=full python -m src.baselines.demo_vs_wear`. Data paths come from `MHC_DATA_DIR` / `MHC_VERSION`; participant-level data stays in `~/.cache/openmhc/` and is never committed.

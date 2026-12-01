@@ -1,0 +1,7 @@
+task,comparison,metric,difference,ci_lo,ci_hi,share_boot_le_0
+Sleep disorder,Wearable only minus demographics only,auprc,-0.10573201810268296,-0.15737914844946016,-0.049752585076738735,1.0
+Sleep disorder,Demographics + wear (paper Linear) minus demographics only,auprc,0.0049278096854260545,-0.02452583404698312,0.03510321352396383,0.37
+Systolic BP,Wearable only minus demographics only,pearson_r,-0.15326990181984598,-0.263621233457623,-0.04769784655537036,0.998
+Systolic BP,Demographics + wear (paper Linear) minus demographics only,pearson_r,-0.037417356708830785,-0.08802136006043289,0.012834522189087913,0.915
+Age,Wearable only minus demographics only,pearson_r,0.3602706334340875,0.30392674090396804,0.4193877454375122,0.0
+Age,Demographics + wear (paper Linear) minus demographics only,pearson_r,0.3614190594268998,0.3085609576123019,0.41777644095167943,0.0

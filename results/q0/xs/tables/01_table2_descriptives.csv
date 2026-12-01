@@ -1,0 +1,46 @@
+variable,level,All,Watch owners,Watch cohort (>=30 d),Phone cohort (>=30 d)
+N,,593,343,110,182
+Age,30-39,167 (28.2%),108 (31.5%),23 (20.9%),35 (19.2%)
+Age,40-49,102 (17.2%),62 (18.1%),<20,35 (19.2%)
+Age,50+,167 (28.2%),85 (24.8%),55 (50.0%),84 (46.2%)
+Age,<30,157 (26.5%),88 (25.7%),<20,28 (15.4%)
+Sex,Female,121 (20.4%),60 (17.5%),22 (20.0%),39 (21.4%)
+Sex,Male,414 (69.8%),276 (80.5%),87 (79.1%),130 (71.4%)
+Sex,Not reported,58 (9.8%),<20,<20,<20
+Race,Not White,60 (10.1%),42 (12.2%),<20,<20
+Race,Not reported,253 (42.7%),134 (39.1%),35 (31.8%),61 (33.5%)
+Race,White,280 (47.2%),167 (48.7%),64 (58.2%),108 (59.3%)
+Hispanic ethnicity,Hispanic,32 (5.4%),22 (6.4%),<20,<20
+Hispanic ethnicity,Not Hispanic,305 (51.4%),187 (54.5%),72 (65.5%),116 (63.7%)
+Hispanic ethnicity,Not reported,256 (43.2%),134 (39.1%),35 (31.8%),61 (33.5%)
+Education (code),Code 5,114 (19.2%),72 (21.0%),22 (20.0%),36 (19.8%)
+Education (code),Codes 1-4,108 (18.2%),71 (20.7%),22 (20.0%),35 (19.2%)
+Education (code),Codes 6-7,118 (19.9%),66 (19.2%),31 (28.2%),50 (27.5%)
+Education (code),Not reported,253 (42.7%),134 (39.1%),35 (31.8%),61 (33.5%)
+Rurality (RUCA),Metro core,161 (27.2%),89 (25.9%),24 (21.8%),43 (23.6%)
+Rurality (RUCA),Metro other,48 (8.1%),28 (8.2%),<20,24 (13.2%)
+Rurality (RUCA),Micropolitan/rural,81 (13.7%),42 (12.2%),<20,27 (14.8%)
+Rurality (RUCA),Not reported,303 (51.1%),184 (53.6%),53 (48.2%),88 (48.4%)
+Country,Not reported,324 (54.6%),170 (49.6%),34 (30.9%),65 (35.7%)
+Country,Other country,<20,<20,<20,<20
+Country,UK,41 (6.9%),27 (7.9%),<20,<20
+Country,US,222 (37.4%),142 (41.4%),63 (57.3%),96 (52.7%)
+smoking,No,178 (30.0%),94 (27.4%),49 (44.5%),78 (42.9%)
+smoking,Not reported,411 (69.3%),247 (72.0%),60 (54.5%),103 (56.6%)
+smoking,Yes,<20,<20,<20,<20
+watch_gen,Gen 0-1 (2015-16),<20,<20,<20,<20
+watch_gen,No watch,250 (42.2%),<20,<20,51 (28.0%)
+watch_gen,Series 2-3 (2016-17),<20,<20,<20,<20
+watch_gen,Series 4-5 (2018-19),46 (7.8%),46 (13.4%),37 (33.6%),43 (23.6%)
+watch_gen,Series 6+/SE/Ultra (2020+),<20,<20,<20,<20
+watch_gen,Unknown,262 (44.2%),262 (76.4%),46 (41.8%),54 (29.7%)
+iPhone generation,Unknown,233 (39.3%),144 (42.0%),25 (22.7%),40 (22.0%)
+iPhone generation,iPhone 2016-17,56 (9.4%),45 (13.1%),30 (27.3%),45 (24.7%)
+iPhone generation,iPhone 2018-19,36 (6.1%),31 (9.0%),26 (23.6%),34 (18.7%)
+iPhone generation,iPhone 2020+,<20,<20,<20,<20
+iPhone generation,iPhone <=2015,254 (42.8%),109 (31.8%),<20,50 (27.5%)
+Sleep disorder,No,417 (70.3%),227 (66.2%),68 (61.8%),121 (66.5%)
+Sleep disorder,Not reported,97 (16.4%),68 (19.8%),<20,26 (14.3%)
+Sleep disorder,Yes,79 (13.3%),48 (14.0%),30 (27.3%),35 (19.2%)
+Demographics survey,Answered,340 (57.3%),209 (60.9%),75 (68.2%),121 (66.5%)
+Demographics survey,Skipped,253 (42.7%),134 (39.1%),35 (31.8%),61 (33.5%)

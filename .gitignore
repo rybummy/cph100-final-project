@@ -1,0 +1,15 @@
+# Data must never be committed (see docs/DATA_ACCESS.md)
+data/
+*.parquet
+*.h5
+*.hdf5
+*.arrow
+*.npz
+*.pdf
+.env
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

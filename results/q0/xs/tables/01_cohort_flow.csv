@@ -1,0 +1,9 @@
+step,participants,% of all
+All participants,593,100.0
+Any sensor data,593,100.0
+Watch in device records,343,57.8
+Any watch data,329,55.5
+Any watch step data,328,55.3
+>= 30 days of watch step data (analytic watch cohort),110,18.5
+Any phone step data,579,97.6
+>= 30 days of phone step data (analytic phone cohort),182,30.7
