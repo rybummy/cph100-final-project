@@ -1,0 +1,25 @@
+task,metric,comparison,condition,value,ci_low,ci_high
+age,r,LSM-2 drop minus Linear drop,T3_8h,0.0462,0.0077,0.0823
+age,r,LSM-2 drop minus XGBoost drop,T3_8h,0.0206,-0.0243,0.0683
+age,r,LSM-2 drop minus Linear drop,T4_phone,0.2584,0.1612,0.3642
+age,r,LSM-2 drop minus XGBoost drop,T4_phone,0.2147,0.1052,0.335
+age,r,LSM-2 minus Linear,T1_ref,0.0921,0.0433,0.1435
+age,r,LSM-2 minus XGBoost,T1_ref,0.0659,0.0242,0.1115
+age,r,LSM-2 minus Linear,T3_8h,0.0459,-0.0034,0.0954
+age,r,LSM-2 minus XGBoost,T3_8h,0.0453,-0.0087,0.1047
+age,r,LSM-2 minus Linear,T4_phone,-0.1663,-0.2695,-0.0602
+age,r,LSM-2 minus XGBoost,T4_phone,-0.1488,-0.2682,-0.033
+age,MAE,LSM-2 drop minus Linear drop,T3_8h,0.6107,0.1708,1.0438
+age,MAE,LSM-2 drop minus XGBoost drop,T3_8h,-0.3525,-1.0149,0.2694
+age,MAE,LSM-2 drop minus Linear drop,T4_phone,3.5861,2.7046,4.478
+age,MAE,LSM-2 drop minus XGBoost drop,T4_phone,0.2068,-0.6421,1.038
+age,MAE,LSM-2 minus Linear,T1_ref,-1.0379,-1.5901,-0.5472
+age,MAE,LSM-2 minus XGBoost,T1_ref,-0.6541,-1.1602,-0.1665
+age,MAE,LSM-2 minus Linear,T3_8h,-0.4272,-0.9344,0.0201
+age,MAE,LSM-2 minus XGBoost,T3_8h,-1.0066,-1.7312,-0.316
+age,MAE,LSM-2 minus Linear,T4_phone,2.5482,1.7314,3.3091
+age,MAE,LSM-2 minus XGBoost,T4_phone,-0.4473,-1.1427,0.2804
+age,r,LSM-2 drop minus Linear drop,T2_older,0.0082,-0.0079,0.0244
+age,r,LSM-2 minus Linear,T2_older,0.0839,0.034,0.134
+age,r,LSM-2 drop minus XGBoost drop,T2_older,0.0055,-0.0122,0.0232
+age,r,LSM-2 minus XGBoost,T2_older,0.0604,0.0175,0.1096

@@ -1,0 +1,369 @@
+task,metric,variable,level,n,model,condition,T1_value,drop,drop_low,drop_high
+age,r,sex,Female,160,Linear,T2_older,0.5452,-0.0109,-0.0324,0.0096
+age,r,sex,Female,160,Linear,T2a_charge,0.5452,-0.0106,-0.0244,0.0013
+age,r,sex,Female,160,Linear,T2b_nosleep,0.5452,-0.0023,-0.0146,0.0107
+age,r,sex,Female,160,Linear,T2c_sparsehr,0.5452,-0.0019,-0.0062,0.0027
+age,r,sex,Female,160,Linear,T3_16h,0.5452,0.0135,-0.0149,0.0435
+age,r,sex,Female,160,Linear,T3_12h,0.5452,0.0511,-0.0053,0.1195
+age,r,sex,Female,160,Linear,T3_8h,0.5452,0.0443,-0.0139,0.1074
+age,r,sex,Female,160,Linear,T4_phone,0.5452,0.2403,0.1309,0.3725
+age,r,sex,Female,160,XGBoost,T2_older,0.5053,0.024,-0.0062,0.0571
+age,r,sex,Female,160,XGBoost,T2a_charge,0.5053,0.0053,-0.0181,0.0274
+age,r,sex,Female,160,XGBoost,T2b_nosleep,0.5053,0.018,-0.0019,0.0394
+age,r,sex,Female,160,XGBoost,T2c_sparsehr,0.5053,-0.0008,-0.0093,0.0079
+age,r,sex,Female,160,XGBoost,T3_16h,0.5053,0.0263,-0.0123,0.0643
+age,r,sex,Female,160,XGBoost,T3_12h,0.5053,0.0255,-0.0291,0.0798
+age,r,sex,Female,160,XGBoost,T3_8h,0.5053,0.0764,0.0087,0.1475
+age,r,sex,Female,160,XGBoost,T4_phone,0.5053,0.3523,0.2232,0.4884
+sleep_disorder,AUPRC,sex,Female,136,Linear,T2_older,0.4503,0.019,-0.0401,0.1015
+sleep_disorder,AUPRC,sex,Female,136,Linear,T2a_charge,0.4503,-0.0063,-0.0281,0.0098
+sleep_disorder,AUPRC,sex,Female,136,Linear,T2b_nosleep,0.4503,0.0368,-0.0246,0.1122
+sleep_disorder,AUPRC,sex,Female,136,Linear,T2c_sparsehr,0.4503,-0.0011,-0.0054,0.0
+sleep_disorder,AUPRC,sex,Female,136,Linear,T3_16h,0.4503,-0.0279,-0.0886,0.0222
+sleep_disorder,AUPRC,sex,Female,136,Linear,T3_12h,0.4503,-0.0131,-0.0676,0.035
+sleep_disorder,AUPRC,sex,Female,136,Linear,T3_8h,0.4503,-0.0021,-0.0877,0.0622
+sleep_disorder,AUPRC,sex,Female,136,Linear,T4_phone,0.4503,0.072,-0.0339,0.1738
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T2_older,0.4382,0.0537,-0.0245,0.1194
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T2a_charge,0.4382,-0.008,-0.0681,0.0381
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T2b_nosleep,0.4382,0.0505,-0.0243,0.107
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T2c_sparsehr,0.4382,-0.0005,-0.0088,0.0151
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T3_16h,0.4382,0.0523,-0.0437,0.1289
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T3_12h,0.4382,0.0767,-0.0235,0.1592
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T3_8h,0.4382,0.0209,-0.0977,0.1482
+sleep_disorder,AUPRC,sex,Female,136,XGBoost,T4_phone,0.4382,0.1332,-0.0645,0.2973
+systolic_bp,r,sex,Female,70,Linear,T2_older,0.4249,0.0563,-0.0324,0.15
+systolic_bp,r,sex,Female,70,Linear,T2a_charge,0.4249,-0.0153,-0.0644,0.0283
+systolic_bp,r,sex,Female,70,Linear,T2b_nosleep,0.4249,0.0696,-0.0207,0.1647
+systolic_bp,r,sex,Female,70,Linear,T2c_sparsehr,0.4249,0.0008,-0.0014,0.003
+systolic_bp,r,sex,Female,70,Linear,T3_16h,0.4249,0.0422,-0.0648,0.1567
+systolic_bp,r,sex,Female,70,Linear,T3_12h,0.4249,-0.0049,-0.1108,0.1078
+systolic_bp,r,sex,Female,70,Linear,T3_8h,0.4249,0.0457,-0.0688,0.1528
+systolic_bp,r,sex,Female,70,Linear,T4_phone,0.4249,0.1163,-0.0541,0.2738
+systolic_bp,r,sex,Female,70,XGBoost,T2_older,0.3349,-0.003,-0.143,0.1072
+systolic_bp,r,sex,Female,70,XGBoost,T2a_charge,0.3349,-0.0276,-0.1416,0.0707
+systolic_bp,r,sex,Female,70,XGBoost,T2b_nosleep,0.3349,-0.0375,-0.1707,0.0614
+systolic_bp,r,sex,Female,70,XGBoost,T2c_sparsehr,0.3349,0.0099,-0.0035,0.0258
+systolic_bp,r,sex,Female,70,XGBoost,T3_16h,0.3349,0.0063,-0.1605,0.1372
+systolic_bp,r,sex,Female,70,XGBoost,T3_12h,0.3349,0.0225,-0.1909,0.2179
+systolic_bp,r,sex,Female,70,XGBoost,T3_8h,0.3349,0.1218,-0.0753,0.3191
+systolic_bp,r,sex,Female,70,XGBoost,T4_phone,0.3349,0.2631,0.0181,0.4857
+age,r,sex,Male,421,Linear,T2_older,0.5528,0.0174,0.0053,0.0296
+age,r,sex,Male,421,Linear,T2a_charge,0.5528,0.0013,-0.007,0.0103
+age,r,sex,Male,421,Linear,T2b_nosleep,0.5528,0.0093,-0.0003,0.0191
+age,r,sex,Male,421,Linear,T2c_sparsehr,0.5528,0.0007,-0.002,0.0042
+age,r,sex,Male,421,Linear,T3_16h,0.5528,0.0046,-0.0141,0.0209
+age,r,sex,Male,421,Linear,T3_12h,0.5528,0.0202,-0.0058,0.0475
+age,r,sex,Male,421,Linear,T3_8h,0.5528,0.0321,0.0019,0.065
+age,r,sex,Male,421,Linear,T4_phone,0.5528,0.1717,0.0967,0.2461
+age,r,sex,Male,421,XGBoost,T2_older,0.5917,0.0075,-0.009,0.0247
+age,r,sex,Male,421,XGBoost,T2a_charge,0.5917,0.0041,-0.0092,0.0176
+age,r,sex,Male,421,XGBoost,T2b_nosleep,0.5917,0.008,-0.0024,0.0185
+age,r,sex,Male,421,XGBoost,T2c_sparsehr,0.5917,0.0005,-0.0036,0.0047
+age,r,sex,Male,421,XGBoost,T3_16h,0.5917,0.0098,-0.0128,0.0315
+age,r,sex,Male,421,XGBoost,T3_12h,0.5917,0.0359,0.0053,0.0652
+age,r,sex,Male,421,XGBoost,T3_8h,0.5917,0.0547,0.0191,0.0902
+age,r,sex,Male,421,XGBoost,T4_phone,0.5917,0.1789,0.104,0.2619
+sleep_disorder,AUPRC,sex,Male,338,Linear,T2_older,0.3683,-0.0372,-0.081,0.0105
+sleep_disorder,AUPRC,sex,Male,338,Linear,T2a_charge,0.3683,-0.0021,-0.014,0.0103
+sleep_disorder,AUPRC,sex,Male,338,Linear,T2b_nosleep,0.3683,-0.0339,-0.0734,0.0135
+sleep_disorder,AUPRC,sex,Male,338,Linear,T2c_sparsehr,0.3683,-0.0004,-0.0018,0.0008
+sleep_disorder,AUPRC,sex,Male,338,Linear,T3_16h,0.3683,0.0304,0.0029,0.0615
+sleep_disorder,AUPRC,sex,Male,338,Linear,T3_12h,0.3683,0.0247,-0.0097,0.0544
+sleep_disorder,AUPRC,sex,Male,338,Linear,T3_8h,0.3683,0.0334,0.0006,0.0792
+sleep_disorder,AUPRC,sex,Male,338,Linear,T4_phone,0.3683,-0.0467,-0.1202,0.0249
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T2_older,0.3406,-0.0361,-0.0858,0.0077
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T2a_charge,0.3406,-0.0162,-0.0536,0.0327
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T2b_nosleep,0.3406,-0.0223,-0.0549,0.0092
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T2c_sparsehr,0.3406,0.0032,-0.0013,0.0139
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T3_16h,0.3406,-0.0162,-0.0868,0.0542
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T3_12h,0.3406,-0.0176,-0.0877,0.0588
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T3_8h,0.3406,0.0169,-0.052,0.0902
+sleep_disorder,AUPRC,sex,Male,338,XGBoost,T4_phone,0.3406,0.0868,0.002,0.1885
+systolic_bp,r,sex,Male,162,Linear,T2_older,0.1141,-0.1016,-0.1885,-0.0033
+systolic_bp,r,sex,Male,162,Linear,T2a_charge,0.1141,-0.0012,-0.0332,0.0318
+systolic_bp,r,sex,Male,162,Linear,T2b_nosleep,0.1141,-0.0814,-0.162,0.0016
+systolic_bp,r,sex,Male,162,Linear,T2c_sparsehr,0.1141,-0.0007,-0.003,0.0008
+systolic_bp,r,sex,Male,162,Linear,T3_16h,0.1141,-0.0529,-0.1517,0.0483
+systolic_bp,r,sex,Male,162,Linear,T3_12h,0.1141,-0.109,-0.256,0.0323
+systolic_bp,r,sex,Male,162,Linear,T3_8h,0.1141,-0.0852,-0.2769,0.1037
+systolic_bp,r,sex,Male,162,Linear,T4_phone,0.1141,-0.1311,-0.3628,0.0972
+systolic_bp,r,sex,Male,162,XGBoost,T2_older,0.1824,-0.044,-0.1602,0.057
+systolic_bp,r,sex,Male,162,XGBoost,T2a_charge,0.1824,-0.0023,-0.0775,0.0696
+systolic_bp,r,sex,Male,162,XGBoost,T2b_nosleep,0.1824,-0.057,-0.1483,0.0389
+systolic_bp,r,sex,Male,162,XGBoost,T2c_sparsehr,0.1824,0.0069,-0.0012,0.0167
+systolic_bp,r,sex,Male,162,XGBoost,T3_16h,0.1824,-0.0303,-0.1225,0.0623
+systolic_bp,r,sex,Male,162,XGBoost,T3_12h,0.1824,-0.0088,-0.1263,0.1003
+systolic_bp,r,sex,Male,162,XGBoost,T3_8h,0.1824,0.0266,-0.094,0.1461
+systolic_bp,r,sex,Male,162,XGBoost,T4_phone,0.1824,0.0858,-0.0729,0.263
+age,r,sex,Not reported,33,Linear,T2_older,0.5406,-0.0335,-0.1145,0.044
+age,r,sex,Not reported,33,Linear,T2a_charge,0.5406,0.0258,-0.0095,0.0811
+age,r,sex,Not reported,33,Linear,T2b_nosleep,0.5406,-0.0643,-0.145,0.0054
+age,r,sex,Not reported,33,Linear,T2c_sparsehr,0.5406,0.0045,-0.0022,0.0155
+age,r,sex,Not reported,33,Linear,T3_16h,0.5406,0.0212,-0.01,0.0639
+age,r,sex,Not reported,33,Linear,T3_12h,0.5406,0.0144,-0.0281,0.0677
+age,r,sex,Not reported,33,Linear,T3_8h,0.5406,0.0593,-0.0163,0.1472
+age,r,sex,Not reported,33,Linear,T4_phone,0.5406,0.2334,0.0188,0.4773
+age,r,sex,Not reported,33,XGBoost,T2_older,0.6962,-0.0099,-0.0603,0.0324
+age,r,sex,Not reported,33,XGBoost,T2a_charge,0.6962,0.0126,-0.0433,0.0614
+age,r,sex,Not reported,33,XGBoost,T2b_nosleep,0.6962,-0.0197,-0.0631,0.0221
+age,r,sex,Not reported,33,XGBoost,T2c_sparsehr,0.6962,0.0201,0.0035,0.0426
+age,r,sex,Not reported,33,XGBoost,T3_16h,0.6962,-0.0315,-0.1746,0.0701
+age,r,sex,Not reported,33,XGBoost,T3_12h,0.6962,-0.0506,-0.2036,0.0791
+age,r,sex,Not reported,33,XGBoost,T3_8h,0.6962,0.0451,-0.1537,0.2638
+age,r,sex,Not reported,33,XGBoost,T4_phone,0.6962,0.2557,0.0466,0.4745
+age,r,age_50,50+,241,Linear,T2_older,0.4282,0.008,-0.0101,0.0259
+age,r,age_50,50+,241,Linear,T2a_charge,0.4282,-0.001,-0.0161,0.0154
+age,r,age_50,50+,241,Linear,T2b_nosleep,0.4282,0.0132,-0.002,0.0284
+age,r,age_50,50+,241,Linear,T2c_sparsehr,0.4282,0.0024,-0.0009,0.0058
+age,r,age_50,50+,241,Linear,T3_16h,0.4282,0.0034,-0.0186,0.0254
+age,r,age_50,50+,241,Linear,T3_12h,0.4282,0.0119,-0.0219,0.0466
+age,r,age_50,50+,241,Linear,T3_8h,0.4282,0.0243,-0.0229,0.0724
+age,r,age_50,50+,241,Linear,T4_phone,0.4282,0.0906,-0.0077,0.1848
+age,r,age_50,50+,241,XGBoost,T2_older,0.4228,0.0083,-0.0149,0.0329
+age,r,age_50,50+,241,XGBoost,T2a_charge,0.4228,0.0032,-0.0161,0.0242
+age,r,age_50,50+,241,XGBoost,T2b_nosleep,0.4228,0.0113,-0.0054,0.0278
+age,r,age_50,50+,241,XGBoost,T2c_sparsehr,0.4228,-0.0004,-0.0067,0.0065
+age,r,age_50,50+,241,XGBoost,T3_16h,0.4228,0.0169,-0.0176,0.0492
+age,r,age_50,50+,241,XGBoost,T3_12h,0.4228,0.0233,-0.0256,0.076
+age,r,age_50,50+,241,XGBoost,T3_8h,0.4228,0.0504,-0.0066,0.1113
+age,r,age_50,50+,241,XGBoost,T4_phone,0.4228,0.1928,0.0835,0.3123
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T2_older,0.4227,0.0031,-0.0399,0.0434
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T2a_charge,0.4227,0.0118,-0.0087,0.027
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T2b_nosleep,0.4227,-0.0011,-0.0473,0.0406
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T2c_sparsehr,0.4227,-0.0003,-0.0035,0.0018
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T3_16h,0.4227,0.0249,-0.0011,0.0553
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T3_12h,0.4227,0.0196,-0.0167,0.0475
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T3_8h,0.4227,0.0182,-0.0147,0.0516
+sleep_disorder,AUPRC,age_50,50+,199,Linear,T4_phone,0.4227,-0.0098,-0.0755,0.0542
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T2_older,0.416,0.0032,-0.0542,0.0512
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T2a_charge,0.416,-0.0201,-0.0609,0.0258
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T2b_nosleep,0.416,0.0046,-0.0305,0.0318
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T2c_sparsehr,0.416,-0.0013,-0.0041,0.0014
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T3_16h,0.416,0.0147,-0.0618,0.0783
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T3_12h,0.416,-0.007,-0.0951,0.0692
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T3_8h,0.416,0.0454,-0.0357,0.1336
+sleep_disorder,AUPRC,age_50,50+,199,XGBoost,T4_phone,0.416,0.1077,-0.0077,0.2196
+systolic_bp,r,age_50,50+,128,Linear,T2_older,0.196,-0.0262,-0.1298,0.0825
+systolic_bp,r,age_50,50+,128,Linear,T2a_charge,0.196,-0.0266,-0.0589,0.0087
+systolic_bp,r,age_50,50+,128,Linear,T2b_nosleep,0.196,0.0069,-0.0628,0.0834
+systolic_bp,r,age_50,50+,128,Linear,T2c_sparsehr,0.196,-0.0011,-0.004,0.0012
+systolic_bp,r,age_50,50+,128,Linear,T3_16h,0.196,-0.0714,-0.198,0.0476
+systolic_bp,r,age_50,50+,128,Linear,T3_12h,0.196,-0.1488,-0.3355,0.0147
+systolic_bp,r,age_50,50+,128,Linear,T3_8h,0.196,-0.1239,-0.3696,0.0887
+systolic_bp,r,age_50,50+,128,Linear,T4_phone,0.196,-0.0934,-0.3719,0.138
+systolic_bp,r,age_50,50+,128,XGBoost,T2_older,0.2201,-0.0173,-0.129,0.0793
+systolic_bp,r,age_50,50+,128,XGBoost,T2a_charge,0.2201,-0.0165,-0.0993,0.0688
+systolic_bp,r,age_50,50+,128,XGBoost,T2b_nosleep,0.2201,-0.0301,-0.1126,0.0444
+systolic_bp,r,age_50,50+,128,XGBoost,T2c_sparsehr,0.2201,0.0147,0.0036,0.0276
+systolic_bp,r,age_50,50+,128,XGBoost,T3_16h,0.2201,0.0097,-0.1117,0.1076
+systolic_bp,r,age_50,50+,128,XGBoost,T3_12h,0.2201,0.0738,-0.0699,0.2011
+systolic_bp,r,age_50,50+,128,XGBoost,T3_8h,0.2201,0.0624,-0.0676,0.192
+systolic_bp,r,age_50,50+,128,XGBoost,T4_phone,0.2201,0.1209,-0.045,0.2773
+age,r,age_50,<50,373,Linear,T2_older,0.2702,0.0072,-0.0098,0.0263
+age,r,age_50,<50,373,Linear,T2a_charge,0.2702,0.0085,-0.002,0.0203
+age,r,age_50,<50,373,Linear,T2b_nosleep,0.2702,-0.0032,-0.0155,0.0105
+age,r,age_50,<50,373,Linear,T2c_sparsehr,0.2702,-0.0003,-0.0046,0.0049
+age,r,age_50,<50,373,Linear,T3_16h,0.2702,0.0189,-0.012,0.0501
+age,r,age_50,<50,373,Linear,T3_12h,0.2702,0.0486,0.0075,0.0938
+age,r,age_50,<50,373,Linear,T3_8h,0.2702,0.035,-0.0164,0.0855
+age,r,age_50,<50,373,Linear,T4_phone,0.2702,-0.0112,-0.091,0.0687
+age,r,age_50,<50,373,XGBoost,T2_older,0.2881,-0.0192,-0.0442,0.0068
+age,r,age_50,<50,373,XGBoost,T2a_charge,0.2881,0.0069,-0.014,0.0273
+age,r,age_50,<50,373,XGBoost,T2b_nosleep,0.2881,-0.0207,-0.0367,-0.0043
+age,r,age_50,<50,373,XGBoost,T2c_sparsehr,0.2881,0.0043,-0.0028,0.0112
+age,r,age_50,<50,373,XGBoost,T3_16h,0.2881,0.0201,-0.0169,0.0534
+age,r,age_50,<50,373,XGBoost,T3_12h,0.2881,0.0198,-0.0302,0.0689
+age,r,age_50,<50,373,XGBoost,T3_8h,0.2881,0.0448,-0.0235,0.1109
+age,r,age_50,<50,373,XGBoost,T4_phone,0.2881,-0.0044,-0.092,0.0826
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T2_older,0.3577,-0.0232,-0.0781,0.0349
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T2a_charge,0.3577,-0.0156,-0.0398,0.0081
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T2b_nosleep,0.3577,0.0081,-0.0496,0.0615
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T2c_sparsehr,0.3577,0.001,-0.0016,0.0041
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T3_16h,0.3577,-0.0032,-0.0499,0.0429
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T3_12h,0.3577,0.002,-0.04,0.0472
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T3_8h,0.3577,0.0022,-0.0664,0.0715
+sleep_disorder,AUPRC,age_50,<50,283,Linear,T4_phone,0.3577,0.029,-0.0702,0.1108
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T2_older,0.3256,-0.0248,-0.072,0.0308
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T2a_charge,0.3256,-0.0018,-0.0455,0.0468
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T2b_nosleep,0.3256,-0.0121,-0.06,0.0276
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T2c_sparsehr,0.3256,0.0008,-0.0082,0.0189
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T3_16h,0.3256,-0.0024,-0.0693,0.0787
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T3_12h,0.3256,0.0207,-0.0493,0.1024
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T3_8h,0.3256,0.0026,-0.0788,0.0814
+sleep_disorder,AUPRC,age_50,<50,283,XGBoost,T4_phone,0.3256,0.1433,0.0477,0.2556
+systolic_bp,r,age_50,<50,108,Linear,T2_older,0.289,-0.1075,-0.2098,-0.0086
+systolic_bp,r,age_50,<50,108,Linear,T2a_charge,0.289,0.0022,-0.0332,0.0428
+systolic_bp,r,age_50,<50,108,Linear,T2b_nosleep,0.289,-0.1034,-0.2103,-0.0058
+systolic_bp,r,age_50,<50,108,Linear,T2c_sparsehr,0.289,0.0002,-0.0009,0.0012
+systolic_bp,r,age_50,<50,108,Linear,T3_16h,0.289,0.0172,-0.0504,0.0964
+systolic_bp,r,age_50,<50,108,Linear,T3_12h,0.289,-0.0119,-0.0991,0.0838
+systolic_bp,r,age_50,<50,108,Linear,T3_8h,0.289,0.0243,-0.0907,0.1588
+systolic_bp,r,age_50,<50,108,Linear,T4_phone,0.289,-0.0976,-0.2774,0.077
+systolic_bp,r,age_50,<50,108,XGBoost,T2_older,0.3086,-0.0365,-0.1583,0.0801
+systolic_bp,r,age_50,<50,108,XGBoost,T2a_charge,0.3086,-0.0267,-0.0952,0.0481
+systolic_bp,r,age_50,<50,108,XGBoost,T2b_nosleep,0.3086,-0.0705,-0.1829,0.0384
+systolic_bp,r,age_50,<50,108,XGBoost,T2c_sparsehr,0.3086,-0.0023,-0.0058,0.0015
+systolic_bp,r,age_50,<50,108,XGBoost,T3_16h,0.3086,-0.0217,-0.1214,0.0679
+systolic_bp,r,age_50,<50,108,XGBoost,T3_12h,0.3086,-0.0257,-0.1585,0.1069
+systolic_bp,r,age_50,<50,108,XGBoost,T3_8h,0.3086,0.0887,-0.0581,0.2364
+systolic_bp,r,age_50,<50,108,XGBoost,T4_phone,0.3086,0.1349,-0.055,0.3252
+age,r,race,Asian,32,Linear,T2_older,0.6474,0.0138,-0.0216,0.0459
+age,r,race,Asian,32,Linear,T2a_charge,0.6474,-0.0008,-0.0286,0.0278
+age,r,race,Asian,32,Linear,T2b_nosleep,0.6474,0.0143,-0.0256,0.0412
+age,r,race,Asian,32,Linear,T2c_sparsehr,0.6474,-0.0002,-0.0038,0.0074
+age,r,race,Asian,32,Linear,T3_16h,0.6474,0.0125,-0.0377,0.0891
+age,r,race,Asian,32,Linear,T3_12h,0.6474,0.0443,-0.0409,0.1911
+age,r,race,Asian,32,Linear,T3_8h,0.6474,0.1104,0.004,0.3037
+age,r,race,Asian,32,Linear,T4_phone,0.6474,0.0571,-0.0872,0.3359
+age,r,race,Asian,32,XGBoost,T2_older,0.5994,-0.0054,-0.0904,0.0631
+age,r,race,Asian,32,XGBoost,T2a_charge,0.5994,-0.0275,-0.1009,0.0315
+age,r,race,Asian,32,XGBoost,T2b_nosleep,0.5994,-0.034,-0.0759,-0.0005
+age,r,race,Asian,32,XGBoost,T2c_sparsehr,0.5994,0.0019,-0.0063,0.0095
+age,r,race,Asian,32,XGBoost,T3_16h,0.5994,-0.0293,-0.1357,0.1078
+age,r,race,Asian,32,XGBoost,T3_12h,0.5994,-0.0342,-0.1684,0.0666
+age,r,race,Asian,32,XGBoost,T3_8h,0.5994,-0.1075,-0.2861,0.0142
+age,r,race,Asian,32,XGBoost,T4_phone,0.5994,0.0474,-0.1726,0.2916
+age,r,race,Not reported,184,Linear,T2_older,0.5001,-0.0013,-0.0248,0.0218
+age,r,race,Not reported,184,Linear,T2a_charge,0.5001,0.0005,-0.013,0.0144
+age,r,race,Not reported,184,Linear,T2b_nosleep,0.5001,-0.0015,-0.0242,0.0216
+age,r,race,Not reported,184,Linear,T2c_sparsehr,0.5001,-0.0017,-0.0059,0.0023
+age,r,race,Not reported,184,Linear,T3_16h,0.5001,0.0311,0.0038,0.0565
+age,r,race,Not reported,184,Linear,T3_12h,0.5001,0.0155,-0.0305,0.0575
+age,r,race,Not reported,184,Linear,T3_8h,0.5001,0.0315,-0.0221,0.0871
+age,r,race,Not reported,184,Linear,T4_phone,0.5001,0.2431,0.1164,0.3709
+age,r,race,Not reported,184,XGBoost,T2_older,0.5694,0.0241,-0.0057,0.0543
+age,r,race,Not reported,184,XGBoost,T2a_charge,0.5694,0.0067,-0.0163,0.033
+age,r,race,Not reported,184,XGBoost,T2b_nosleep,0.5694,0.0127,-0.0053,0.0318
+age,r,race,Not reported,184,XGBoost,T2c_sparsehr,0.5694,0.0036,-0.0029,0.0114
+age,r,race,Not reported,184,XGBoost,T3_16h,0.5694,0.0434,0.0017,0.0871
+age,r,race,Not reported,184,XGBoost,T3_12h,0.5694,0.0303,-0.0166,0.0802
+age,r,race,Not reported,184,XGBoost,T3_8h,0.5694,0.066,0.0054,0.1265
+age,r,race,Not reported,184,XGBoost,T4_phone,0.5694,0.3435,0.2056,0.4838
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T2_older,0.4113,-0.1279,-0.2292,-0.018
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T2a_charge,0.4113,-0.0171,-0.0407,-0.0016
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T2b_nosleep,0.4113,-0.1222,-0.2165,-0.0281
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T2c_sparsehr,0.4113,-0.001,-0.0039,0.0
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T3_16h,0.4113,0.0063,-0.0401,0.0518
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T3_12h,0.4113,0.0075,-0.0454,0.0606
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T3_8h,0.4113,0.0173,-0.0662,0.1145
+sleep_disorder,AUPRC,race,Not reported,82,Linear,T4_phone,0.4113,-0.1803,-0.2948,-0.0171
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T2_older,0.3996,-0.0577,-0.1119,0.0113
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T2a_charge,0.3996,-0.028,-0.0692,0.0007
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T2b_nosleep,0.3996,-0.0604,-0.1027,-0.0028
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T2c_sparsehr,0.3996,0.0048,-0.0101,0.033
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T3_16h,0.3996,-0.0495,-0.1162,0.0413
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T3_12h,0.3996,0.0156,-0.0764,0.1181
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T3_8h,0.3996,0.0472,-0.0426,0.135
+sleep_disorder,AUPRC,race,Not reported,82,XGBoost,T4_phone,0.3996,0.0228,-0.1572,0.1882
+age,r,race,White,361,Linear,T2_older,0.5474,0.0132,-0.002,0.0282
+age,r,race,White,361,Linear,T2a_charge,0.5474,-0.0029,-0.0122,0.0063
+age,r,race,White,361,Linear,T2b_nosleep,0.5474,0.0069,-0.0029,0.0162
+age,r,race,White,361,Linear,T2c_sparsehr,0.5474,0.0012,-0.002,0.0052
+age,r,race,White,361,Linear,T3_16h,0.5474,0.0007,-0.0174,0.0187
+age,r,race,White,361,Linear,T3_12h,0.5474,0.0327,0.0004,0.0714
+age,r,race,White,361,Linear,T3_8h,0.5474,0.0331,-0.0014,0.0653
+age,r,race,White,361,Linear,T4_phone,0.5474,0.1979,0.1286,0.2746
+age,r,race,White,361,XGBoost,T2_older,0.5593,0.0082,-0.0088,0.0264
+age,r,race,White,361,XGBoost,T2a_charge,0.5593,0.0042,-0.0096,0.0177
+age,r,race,White,361,XGBoost,T2b_nosleep,0.5593,0.0132,0.0021,0.0247
+age,r,race,White,361,XGBoost,T2c_sparsehr,0.5593,-0.0005,-0.005,0.0047
+age,r,race,White,361,XGBoost,T3_16h,0.5593,0.0028,-0.0193,0.0242
+age,r,race,White,361,XGBoost,T3_12h,0.5593,0.0359,0.0031,0.0706
+age,r,race,White,361,XGBoost,T3_8h,0.5593,0.0603,0.0166,0.1051
+age,r,race,White,361,XGBoost,T4_phone,0.5593,0.2062,0.1257,0.2914
+sleep_disorder,AUPRC,race,White,337,Linear,T2_older,0.3878,0.0143,-0.0212,0.0536
+sleep_disorder,AUPRC,race,White,337,Linear,T2a_charge,0.3878,0.0055,-0.0156,0.024
+sleep_disorder,AUPRC,race,White,337,Linear,T2b_nosleep,0.3878,0.0245,-0.0117,0.0628
+sleep_disorder,AUPRC,race,White,337,Linear,T2c_sparsehr,0.3878,-0.0006,-0.0025,0.0009
+sleep_disorder,AUPRC,race,White,337,Linear,T3_16h,0.3878,0.0082,-0.0195,0.0351
+sleep_disorder,AUPRC,race,White,337,Linear,T3_12h,0.3878,-0.0023,-0.0309,0.0222
+sleep_disorder,AUPRC,race,White,337,Linear,T3_8h,0.3878,0.0074,-0.0302,0.0415
+sleep_disorder,AUPRC,race,White,337,Linear,T4_phone,0.3878,0.0305,-0.0342,0.0897
+sleep_disorder,AUPRC,race,White,337,XGBoost,T2_older,0.3863,0.0138,-0.0348,0.0642
+sleep_disorder,AUPRC,race,White,337,XGBoost,T2a_charge,0.3863,0.0038,-0.0366,0.0466
+sleep_disorder,AUPRC,race,White,337,XGBoost,T2b_nosleep,0.3863,0.0172,-0.0215,0.045
+sleep_disorder,AUPRC,race,White,337,XGBoost,T2c_sparsehr,0.3863,-0.0012,-0.0038,0.001
+sleep_disorder,AUPRC,race,White,337,XGBoost,T3_16h,0.3863,0.0259,-0.0353,0.0937
+sleep_disorder,AUPRC,race,White,337,XGBoost,T3_12h,0.3863,-0.0018,-0.073,0.0652
+sleep_disorder,AUPRC,race,White,337,XGBoost,T3_8h,0.3863,0.0333,-0.0395,0.1135
+sleep_disorder,AUPRC,race,White,337,XGBoost,T4_phone,0.3863,0.1448,0.0379,0.2493
+systolic_bp,r,race,White,202,Linear,T2_older,0.2633,-0.0439,-0.1262,0.0321
+systolic_bp,r,race,White,202,Linear,T2a_charge,0.2633,-0.0165,-0.0394,0.0056
+systolic_bp,r,race,White,202,Linear,T2b_nosleep,0.2633,-0.0418,-0.1211,0.0368
+systolic_bp,r,race,White,202,Linear,T2c_sparsehr,0.2633,-0.001,-0.003,0.0006
+systolic_bp,r,race,White,202,Linear,T3_16h,0.2633,0.0033,-0.0544,0.06
+systolic_bp,r,race,White,202,Linear,T3_12h,0.2633,-0.0412,-0.118,0.0294
+systolic_bp,r,race,White,202,Linear,T3_8h,0.2633,-0.0058,-0.1085,0.0979
+systolic_bp,r,race,White,202,Linear,T4_phone,0.2633,-0.0522,-0.2024,0.086
+systolic_bp,r,race,White,202,XGBoost,T2_older,0.2778,-0.0338,-0.1204,0.0512
+systolic_bp,r,race,White,202,XGBoost,T2a_charge,0.2778,-0.0221,-0.0807,0.0319
+systolic_bp,r,race,White,202,XGBoost,T2b_nosleep,0.2778,-0.0552,-0.1334,0.0202
+systolic_bp,r,race,White,202,XGBoost,T2c_sparsehr,0.2778,0.0072,-0.0003,0.0158
+systolic_bp,r,race,White,202,XGBoost,T3_16h,0.2778,-0.0275,-0.1092,0.0513
+systolic_bp,r,race,White,202,XGBoost,T3_12h,0.2778,0.0074,-0.0962,0.1133
+systolic_bp,r,race,White,202,XGBoost,T3_8h,0.2778,0.0468,-0.0586,0.146
+systolic_bp,r,race,White,202,XGBoost,T4_phone,0.2778,0.1207,-0.0205,0.2538
+age,r,sleep_disorder,No,385,Linear,T2_older,0.5431,0.0134,-0.0015,0.0287
+age,r,sleep_disorder,No,385,Linear,T2a_charge,0.5431,-0.0016,-0.0102,0.0079
+age,r,sleep_disorder,No,385,Linear,T2b_nosleep,0.5431,0.0055,-0.0054,0.0163
+age,r,sleep_disorder,No,385,Linear,T2c_sparsehr,0.5431,-0.0002,-0.0032,0.0032
+age,r,sleep_disorder,No,385,Linear,T3_16h,0.5431,0.0011,-0.0184,0.0205
+age,r,sleep_disorder,No,385,Linear,T3_12h,0.5431,0.0263,-0.0061,0.0635
+age,r,sleep_disorder,No,385,Linear,T3_8h,0.5431,0.0274,-0.0072,0.0615
+age,r,sleep_disorder,No,385,Linear,T4_phone,0.5431,0.1549,0.0902,0.2196
+age,r,sleep_disorder,No,385,XGBoost,T2_older,0.573,0.0071,-0.0104,0.0244
+age,r,sleep_disorder,No,385,XGBoost,T2a_charge,0.573,0.0031,-0.0108,0.0175
+age,r,sleep_disorder,No,385,XGBoost,T2b_nosleep,0.573,0.0083,-0.0021,0.0183
+age,r,sleep_disorder,No,385,XGBoost,T2c_sparsehr,0.573,0.001,-0.0036,0.0055
+age,r,sleep_disorder,No,385,XGBoost,T3_16h,0.573,0.0032,-0.0197,0.0267
+age,r,sleep_disorder,No,385,XGBoost,T3_12h,0.573,0.0299,-0.0018,0.0632
+age,r,sleep_disorder,No,385,XGBoost,T3_8h,0.573,0.0527,0.0122,0.0953
+age,r,sleep_disorder,No,385,XGBoost,T4_phone,0.573,0.1957,0.1228,0.2726
+systolic_bp,r,sleep_disorder,No,193,Linear,T2_older,0.2172,-0.086,-0.1646,0.0005
+systolic_bp,r,sleep_disorder,No,193,Linear,T2a_charge,0.2172,-0.0193,-0.0489,0.0086
+systolic_bp,r,sleep_disorder,No,193,Linear,T2b_nosleep,0.2172,-0.0585,-0.1302,0.0137
+systolic_bp,r,sleep_disorder,No,193,Linear,T2c_sparsehr,0.2172,-0.0007,-0.0028,0.0008
+systolic_bp,r,sleep_disorder,No,193,Linear,T3_16h,0.2172,-0.0409,-0.1313,0.04
+systolic_bp,r,sleep_disorder,No,193,Linear,T3_12h,0.2172,-0.1043,-0.2352,0.0093
+systolic_bp,r,sleep_disorder,No,193,Linear,T3_8h,0.2172,-0.0688,-0.2363,0.0718
+systolic_bp,r,sleep_disorder,No,193,Linear,T4_phone,0.2172,-0.1366,-0.3422,0.046
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T2_older,0.2698,-0.0262,-0.1082,0.0551
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T2a_charge,0.2698,-0.0174,-0.0807,0.0463
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T2b_nosleep,0.2698,-0.0562,-0.1305,0.0148
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T2c_sparsehr,0.2698,0.0051,-0.0012,0.0126
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T3_16h,0.2698,-0.0196,-0.1003,0.062
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T3_12h,0.2698,0.0117,-0.086,0.1022
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T3_8h,0.2698,0.0731,-0.0324,0.1806
+systolic_bp,r,sleep_disorder,No,193,XGBoost,T4_phone,0.2698,0.1657,0.0259,0.2967
+age,r,sleep_disorder,Yes,97,Linear,T2_older,0.5392,-0.0077,-0.0363,0.0212
+age,r,sleep_disorder,Yes,97,Linear,T2a_charge,0.5392,-0.002,-0.0194,0.0173
+age,r,sleep_disorder,Yes,97,Linear,T2b_nosleep,0.5392,-0.005,-0.028,0.0191
+age,r,sleep_disorder,Yes,97,Linear,T2c_sparsehr,0.5392,0.0024,-0.0015,0.0062
+age,r,sleep_disorder,Yes,97,Linear,T3_16h,0.5392,0.0056,-0.0243,0.0309
+age,r,sleep_disorder,Yes,97,Linear,T3_12h,0.5392,0.0348,-0.0105,0.0816
+age,r,sleep_disorder,Yes,97,Linear,T3_8h,0.5392,0.0111,-0.0611,0.0798
+age,r,sleep_disorder,Yes,97,Linear,T4_phone,0.5392,0.2591,0.0864,0.445
+age,r,sleep_disorder,Yes,97,XGBoost,T2_older,0.5215,0.0449,0.0059,0.0878
+age,r,sleep_disorder,Yes,97,XGBoost,T2a_charge,0.5215,0.0259,-0.0016,0.0559
+age,r,sleep_disorder,Yes,97,XGBoost,T2b_nosleep,0.5215,0.0162,-0.0128,0.0459
+age,r,sleep_disorder,Yes,97,XGBoost,T2c_sparsehr,0.5215,0.0039,-0.0033,0.0139
+age,r,sleep_disorder,Yes,97,XGBoost,T3_16h,0.5215,0.0637,0.0179,0.1071
+age,r,sleep_disorder,Yes,97,XGBoost,T3_12h,0.5215,0.0866,0.0113,0.1568
+age,r,sleep_disorder,Yes,97,XGBoost,T3_8h,0.5215,0.1,0.0251,0.1829
+age,r,sleep_disorder,Yes,97,XGBoost,T4_phone,0.5215,0.3019,0.139,0.4755
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T2_older,0.3499,0.0351,-0.0561,0.1329
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T2a_charge,0.3499,0.0234,-0.0137,0.0647
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T2b_nosleep,0.3499,0.0255,-0.0715,0.1183
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T2c_sparsehr,0.3499,0.0008,-0.0004,0.0028
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T3_16h,0.3499,0.0467,-0.0351,0.1406
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T3_12h,0.3499,0.0406,-0.0675,0.1585
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T3_8h,0.3499,0.052,-0.0518,0.1773
+systolic_bp,r,sleep_disorder,Yes,39,Linear,T4_phone,0.3499,0.1019,-0.0911,0.2748
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T2_older,0.2651,-0.0031,-0.1494,0.1482
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T2a_charge,0.2651,-0.0426,-0.1419,0.0838
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T2b_nosleep,0.2651,0.0132,-0.0999,0.118
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T2c_sparsehr,0.2651,0.0168,-0.0033,0.049
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T3_16h,0.2651,0.0761,-0.1142,0.2534
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T3_12h,0.2651,0.1007,-0.1339,0.3555
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T3_8h,0.2651,0.1166,-0.0997,0.3511
+systolic_bp,r,sleep_disorder,Yes,39,XGBoost,T4_phone,0.2651,0.0091,-0.2023,0.2229

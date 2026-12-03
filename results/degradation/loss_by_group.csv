@@ -1,0 +1,154 @@
+variable,level,condition,n,hr_hours,hr_hours_lost,pct_days_pass_12h
+age_50,50+,T1_ref,762,17.16,0.0,99.83
+age_50,50+,T2_older,762,14.98,2.19,90.29
+age_50,50+,T2a_charge,762,15.05,2.12,90.45
+age_50,50+,T2b_nosleep,762,17.16,0.0,99.83
+age_50,50+,T2c_sparsehr,762,17.08,0.08,99.63
+age_50,50+,T3_16h,762,12.79,4.37,78.87
+age_50,50+,T3_12h,762,9.74,7.43,47.87
+age_50,50+,T3_8h,762,6.27,10.89,14.33
+age_50,50+,T4_phone,762,0.0,17.16,2.39
+age_50,<50,T1_ref,1209,16.53,0.0,99.69
+age_50,<50,T2_older,1209,14.45,2.09,90.04
+age_50,<50,T2a_charge,1209,14.54,1.99,90.41
+age_50,<50,T2b_nosleep,1209,16.53,0.0,99.69
+age_50,<50,T2c_sparsehr,1209,16.43,0.11,99.42
+age_50,<50,T3_16h,1209,12.43,4.1,78.46
+age_50,<50,T3_12h,1209,9.48,7.05,52.52
+age_50,<50,T3_8h,1209,6.09,10.44,20.43
+age_50,<50,T4_phone,1209,0.0,16.53,5.04
+all,all,T1_ref,1971,16.78,0.0,99.74
+all,all,T2_older,1971,14.65,2.13,90.13
+all,all,T2a_charge,1971,14.74,2.04,90.43
+all,all,T2b_nosleep,1971,16.78,0.0,99.74
+all,all,T2c_sparsehr,1971,16.68,0.09,99.5
+all,all,T3_16h,1971,12.57,4.21,78.61
+all,all,T3_12h,1971,9.58,7.2,50.72
+all,all,T3_8h,1971,6.16,10.61,18.07
+all,all,T4_phone,1971,0.0,16.78,4.02
+race,Asian,T1_ref,75,16.47,0.0,99.65
+race,Asian,T2_older,75,14.45,2.02,89.69
+race,Asian,T2a_charge,75,14.53,1.94,90.59
+race,Asian,T2b_nosleep,75,16.47,0.0,99.65
+race,Asian,T2c_sparsehr,75,16.36,0.11,99.53
+race,Asian,T3_16h,75,12.47,4.0,76.83
+race,Asian,T3_12h,75,9.57,6.9,48.74
+race,Asian,T3_8h,75,6.1,10.37,15.76
+race,Asian,T4_phone,75,0.0,16.47,2.96
+race,Black,T1_ref,43,17.17,0.0,99.89
+race,Black,T2_older,43,14.88,2.29,89.57
+race,Black,T2a_charge,43,14.98,2.19,89.84
+race,Black,T2b_nosleep,43,17.17,0.0,99.89
+race,Black,T2c_sparsehr,43,17.08,0.09,99.86
+race,Black,T3_16h,43,12.56,4.61,76.67
+race,Black,T3_12h,43,9.57,7.6,49.1
+race,Black,T3_8h,43,6.21,10.96,18.73
+race,Black,T4_phone,43,0.0,17.17,4.42
+race,Multiple,T1_ref,48,17.24,0.0,99.91
+race,Multiple,T2_older,48,14.98,2.26,88.83
+race,Multiple,T2a_charge,48,15.01,2.23,88.95
+race,Multiple,T2b_nosleep,48,17.24,0.0,99.91
+race,Multiple,T2c_sparsehr,48,17.15,0.09,99.71
+race,Multiple,T3_16h,48,12.71,4.52,75.9
+race,Multiple,T3_12h,48,9.7,7.53,47.63
+race,Multiple,T3_8h,48,6.26,10.98,18.83
+race,Multiple,T4_phone,48,0.0,17.24,5.05
+race,Not reported,T1_ref,625,16.69,0.0,99.66
+race,Not reported,T2_older,625,14.58,2.11,90.6
+race,Not reported,T2a_charge,625,14.65,2.04,90.46
+race,Not reported,T2b_nosleep,625,16.69,0.0,99.66
+race,Not reported,T2c_sparsehr,625,16.62,0.07,99.55
+race,Not reported,T3_16h,625,12.48,4.21,79.31
+race,Not reported,T3_12h,625,9.53,7.16,52.17
+race,Not reported,T3_8h,625,6.15,10.54,19.51
+race,Not reported,T4_phone,625,0.0,16.69,5.13
+race,Other,T1_ref,37,16.42,0.0,99.67
+race,Other,T2_older,37,14.44,1.98,92.14
+race,Other,T2a_charge,37,14.47,1.95,90.81
+race,Other,T2b_nosleep,37,16.42,0.0,99.67
+race,Other,T2c_sparsehr,37,16.31,0.11,99.0
+race,Other,T3_16h,37,12.51,3.91,82.28
+race,Other,T3_12h,37,9.45,6.97,56.56
+race,Other,T3_8h,37,6.11,10.32,22.56
+race,Other,T4_phone,37,0.0,16.42,5.83
+race,White,T1_ref,1143,16.82,0.0,99.78
+race,White,T2_older,1143,14.69,2.14,89.92
+race,White,T2a_charge,1143,14.78,2.04,90.47
+race,White,T2b_nosleep,1143,16.82,0.0,99.78
+race,White,T2c_sparsehr,1143,16.72,0.11,99.47
+race,White,T3_16h,1143,12.62,4.2,78.42
+race,White,T3_12h,1143,9.61,7.21,50.07
+race,White,T3_8h,1143,6.17,10.65,17.24
+race,White,T4_phone,1143,0.0,16.82,3.36
+sex,Female,T1_ref,483,16.71,0.0,99.63
+sex,Female,T2_older,483,14.6,2.11,88.67
+sex,Female,T2a_charge,483,14.68,2.03,89.24
+sex,Female,T2b_nosleep,483,16.71,0.0,99.63
+sex,Female,T2c_sparsehr,483,16.62,0.09,99.29
+sex,Female,T3_16h,483,12.57,4.14,76.54
+sex,Female,T3_12h,483,9.55,7.15,45.0
+sex,Female,T3_8h,483,6.15,10.55,12.47
+sex,Female,T4_phone,483,0.0,16.71,2.58
+sex,Male,T1_ref,1380,16.77,0.0,99.78
+sex,Male,T2_older,1380,14.64,2.12,90.3
+sex,Male,T2a_charge,1380,14.73,2.03,90.52
+sex,Male,T2b_nosleep,1380,16.77,0.0,99.78
+sex,Male,T2c_sparsehr,1380,16.67,0.1,99.56
+sex,Male,T3_16h,1380,12.56,4.21,78.83
+sex,Male,T3_12h,1380,9.58,7.19,52.05
+sex,Male,T3_8h,1380,6.16,10.61,19.62
+sex,Male,T4_phone,1380,0.0,16.77,4.31
+sex,Not reported,T1_ref,108,17.21,0.0,99.74
+sex,Not reported,T2_older,108,15.0,2.21,94.6
+sex,Not reported,T2a_charge,108,15.03,2.17,94.57
+sex,Not reported,T2b_nosleep,108,17.21,0.0,99.74
+sex,Not reported,T2c_sparsehr,108,17.14,0.06,99.7
+sex,Not reported,T3_16h,108,12.71,4.5,85.2
+sex,Not reported,T3_12h,108,9.67,7.54,59.36
+sex,Not reported,T3_8h,108,6.29,10.92,23.38
+sex,Not reported,T4_phone,108,0.0,17.21,6.72
+sleep_disorder,No,T1_ref,1178,16.58,0.0,99.77
+sleep_disorder,No,T2_older,1178,14.51,2.06,89.87
+sleep_disorder,No,T2a_charge,1178,14.62,1.96,90.4
+sleep_disorder,No,T2b_nosleep,1178,16.58,0.0,99.77
+sleep_disorder,No,T2c_sparsehr,1178,16.47,0.11,99.46
+sleep_disorder,No,T3_16h,1178,12.55,4.03,78.59
+sleep_disorder,No,T3_12h,1178,9.56,7.02,50.89
+sleep_disorder,No,T3_8h,1178,6.14,10.44,18.39
+sleep_disorder,No,T4_phone,1178,0.0,16.58,3.85
+sleep_disorder,Yes,T1_ref,316,17.32,0.0,99.78
+sleep_disorder,Yes,T2_older,316,14.99,2.33,89.21
+sleep_disorder,Yes,T2a_charge,316,15.04,2.28,89.4
+sleep_disorder,Yes,T2b_nosleep,316,17.32,0.0,99.78
+sleep_disorder,Yes,T2c_sparsehr,316,17.24,0.09,99.56
+sleep_disorder,Yes,T3_16h,316,12.61,4.72,76.33
+sleep_disorder,Yes,T3_12h,316,9.6,7.73,46.73
+sleep_disorder,Yes,T3_8h,316,6.22,11.1,15.09
+sleep_disorder,Yes,T4_phone,316,0.0,17.32,3.32
+split,test,T1_ref,614,16.73,0.0,99.75
+split,test,T2_older,614,14.65,2.08,90.19
+split,test,T2a_charge,614,14.71,2.02,90.61
+split,test,T2b_nosleep,614,16.73,0.0,99.75
+split,test,T2c_sparsehr,614,16.63,0.1,99.5
+split,test,T3_16h,614,12.6,4.13,78.9
+split,test,T3_12h,614,9.59,7.14,50.38
+split,test,T3_8h,614,6.18,10.55,17.72
+split,test,T4_phone,614,0.0,16.73,3.76
+split,train,T1_ref,1150,16.81,0.0,99.74
+split,train,T2_older,1150,14.66,2.15,89.99
+split,train,T2a_charge,1150,14.76,2.05,90.26
+split,train,T2b_nosleep,1150,16.81,0.0,99.74
+split,train,T2c_sparsehr,1150,16.72,0.09,99.51
+split,train,T3_16h,1150,12.56,4.25,78.25
+split,train,T3_12h,1150,9.58,7.23,50.74
+split,train,T3_8h,1150,6.16,10.66,18.12
+split,train,T4_phone,1150,0.0,16.81,3.9
+split,validation,T1_ref,207,16.71,0.0,99.71
+split,validation,T2_older,207,14.59,2.12,90.77
+split,validation,T2a_charge,207,14.67,2.04,90.8
+split,validation,T2b_nosleep,207,16.71,0.0,99.71
+split,validation,T2c_sparsehr,207,16.6,0.11,99.48
+split,validation,T3_16h,207,12.53,4.18,79.82
+split,validation,T3_12h,207,9.53,7.18,51.64
+split,validation,T3_8h,207,6.14,10.57,18.9
+split,validation,T4_phone,207,0.0,16.71,5.4

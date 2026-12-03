@@ -117,15 +117,25 @@ For **Q2**, each Tier 2–4 change is also applied **on its own** to isolate its
 │   ├── DATA_ACCESS.md        # How to get OpenMHC; data-use rules
 │   ├── Q0_PLAN.md            # Q0 methods
 │   ├── Q0_RESULTS.md         # Q0 findings (full release)
+│   ├── DEGRADATION_PLAN.md   # Simulated device tiers: plan
+│   ├── DEGRADATION_RESULTS.md # Simulated device tiers: results and ML hand-off
+│   ├── EVAL_RESULTS.md       # Q1-Q3: model performance across tiers
+│   ├── PIPELINE_CHANGES.md   # Log of edits to Manal's pipeline.py
+│   ├── LSM2_RESULTS.md       # LSM-2 foundation-model add-on across tiers
 │   └── GO_NOGO.md            # Demographics-only vs wearable baselines
 ├── src/
 │   ├── q0/                   # Q0 pipeline: config, HDF5 extraction, cohort, metrics, stats, plots
-│   └── baselines/            # OpenMHC Linear features + demographics-vs-wearable comparison
+│   ├── baselines/            # OpenMHC Linear features + demographics-vs-wearable comparison
+│   ├── degrade/              # Simulated device tiers (degradation pipeline)
+│   └── evaluate/             # Q1-Q3 evaluation (uses pipeline.py features and models); lsm2*.py = LSM-2 add-on
 ├── notebooks/                # Q0 analyses 01-07 (outputs from the full release)
 └── results/                  # Aggregate tables and figures only (no participant-level data)
     ├── q0/full/              # Full release: tables/, figures/, writeup_figures/
     ├── q0/xs/                # XS pilot
-    └── baselines/full/       # Go/no-go results
+    ├── baselines/full/       # Go/no-go results
+    ├── degradation/          # Degradation parameters, validation, figures
+    ├── evaluation/           # Q1-Q3 metrics, gaps, figures
+    └── pipeline/full/        # Manal's pipeline on the full release
 ```
 
 **Reproducing:** install OpenMHC per `docs/DATA_ACCESS.md`, then `MHC_VERSION=full python -m src.q0.extract`, execute `notebooks/01`–`07`, and run `MHC_VERSION=full python -m src.baselines.demo_vs_wear`. Data paths come from `MHC_DATA_DIR` / `MHC_VERSION`; participant-level data stays in `~/.cache/openmhc/` and is never committed.

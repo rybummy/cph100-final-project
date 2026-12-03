@@ -1,0 +1,209 @@
+task,metric,variable,level,n,model,condition,value,ci_low,ci_high
+age,r,all,all,614,LSM-2,T1_ref,0.6433,0.5862,0.6961
+age,r,all,all,614,LSM-2,T2_older,0.6265,0.5692,0.6802
+age,r,all,all,614,LSM-2,T3_8h,0.56,0.4987,0.6154
+age,r,all,all,614,LSM-2,T4_phone,0.1908,0.1114,0.2703
+age,r,all,all,614,Linear,T1_ref,0.5512,0.489,0.6098
+age,r,all,all,614,Linear,T2_older,0.5426,0.4778,0.6009
+age,r,all,all,614,Linear,T3_12h,0.5244,0.4603,0.5848
+age,r,all,all,614,Linear,T3_16h,0.5432,0.4787,0.6034
+age,r,all,all,614,Linear,T3_8h,0.5141,0.4445,0.5748
+age,r,all,all,614,Linear,T4_phone,0.3572,0.2851,0.4258
+age,r,all,all,614,XGBoost,T1_ref,0.5774,0.516,0.6369
+age,r,all,all,614,XGBoost,T2_older,0.5661,0.5003,0.6253
+age,r,all,all,614,XGBoost,T3_12h,0.5445,0.4798,0.6074
+age,r,all,all,614,XGBoost,T3_16h,0.5641,0.4995,0.6238
+age,r,all,all,614,XGBoost,T3_8h,0.5147,0.4482,0.5787
+age,r,all,all,614,XGBoost,T4_phone,0.3397,0.2559,0.4166
+age,r,sex,Female,160,LSM-2,T1_ref,0.6117,0.5108,0.6908
+age,r,sex,Female,160,LSM-2,T2_older,0.5983,0.4886,0.6844
+age,r,sex,Female,160,LSM-2,T3_8h,0.5259,0.3985,0.625
+age,r,sex,Female,160,LSM-2,T4_phone,0.2296,0.0721,0.3902
+age,r,sex,Female,160,Linear,T1_ref,0.5452,0.4226,0.6457
+age,r,sex,Female,160,Linear,T2_older,0.5561,0.4415,0.6514
+age,r,sex,Female,160,Linear,T3_12h,0.4941,0.3707,0.5978
+age,r,sex,Female,160,Linear,T3_16h,0.5317,0.4119,0.6299
+age,r,sex,Female,160,Linear,T3_8h,0.5009,0.3804,0.6003
+age,r,sex,Female,160,Linear,T4_phone,0.3049,0.1575,0.4309
+age,r,sex,Female,160,XGBoost,T1_ref,0.5053,0.3753,0.613
+age,r,sex,Female,160,XGBoost,T2_older,0.4813,0.3392,0.603
+age,r,sex,Female,160,XGBoost,T3_12h,0.4798,0.3377,0.6011
+age,r,sex,Female,160,XGBoost,T3_16h,0.4789,0.3491,0.5934
+age,r,sex,Female,160,XGBoost,T3_8h,0.4289,0.2859,0.5473
+age,r,sex,Female,160,XGBoost,T4_phone,0.153,-0.0013,0.3065
+age,r,sex,Male,421,LSM-2,T1_ref,0.6557,0.5824,0.7183
+age,r,sex,Male,421,LSM-2,T2_older,0.6387,0.562,0.7025
+age,r,sex,Male,421,LSM-2,T3_8h,0.5799,0.5075,0.6495
+age,r,sex,Male,421,LSM-2,T4_phone,0.1701,0.0749,0.2639
+age,r,sex,Male,421,Linear,T1_ref,0.5528,0.476,0.623
+age,r,sex,Male,421,Linear,T2_older,0.5354,0.4559,0.6081
+age,r,sex,Male,421,Linear,T3_12h,0.5326,0.4516,0.6106
+age,r,sex,Male,421,Linear,T3_16h,0.5482,0.4674,0.6228
+age,r,sex,Male,421,Linear,T3_8h,0.5207,0.4367,0.5977
+age,r,sex,Male,421,Linear,T4_phone,0.3811,0.2931,0.4644
+age,r,sex,Male,421,XGBoost,T1_ref,0.5917,0.5141,0.6643
+age,r,sex,Male,421,XGBoost,T2_older,0.5842,0.5066,0.6568
+age,r,sex,Male,421,XGBoost,T3_12h,0.5558,0.4731,0.6336
+age,r,sex,Male,421,XGBoost,T3_16h,0.5819,0.5022,0.6546
+age,r,sex,Male,421,XGBoost,T3_8h,0.537,0.4565,0.6097
+age,r,sex,Male,421,XGBoost,T4_phone,0.4128,0.3214,0.5031
+age,r,sex,Not reported,33,LSM-2,T1_ref,0.6284,0.3767,0.809
+age,r,sex,Not reported,33,LSM-2,T2_older,0.5836,0.3186,0.79
+age,r,sex,Not reported,33,LSM-2,T3_8h,0.4721,0.1487,0.7098
+age,r,sex,Not reported,33,LSM-2,T4_phone,0.2422,-0.1832,0.5852
+age,r,sex,Not reported,33,Linear,T1_ref,0.5406,0.3427,0.7237
+age,r,sex,Not reported,33,Linear,T2_older,0.5742,0.3839,0.7256
+age,r,sex,Not reported,33,Linear,T3_12h,0.5262,0.3054,0.7136
+age,r,sex,Not reported,33,Linear,T3_16h,0.5194,0.3056,0.7115
+age,r,sex,Not reported,33,Linear,T3_8h,0.4813,0.2312,0.6906
+age,r,sex,Not reported,33,Linear,T4_phone,0.3072,0.0461,0.5261
+age,r,sex,Not reported,33,XGBoost,T1_ref,0.6962,0.4678,0.8483
+age,r,sex,Not reported,33,XGBoost,T2_older,0.7061,0.4871,0.8582
+age,r,sex,Not reported,33,XGBoost,T3_12h,0.7468,0.5831,0.8568
+age,r,sex,Not reported,33,XGBoost,T3_16h,0.7277,0.5696,0.8424
+age,r,sex,Not reported,33,XGBoost,T3_8h,0.6511,0.4373,0.8088
+age,r,sex,Not reported,33,XGBoost,T4_phone,0.4405,0.1542,0.6674
+age,r,sleep_disorder,No,385,LSM-2,T1_ref,0.6494,0.5839,0.7153
+age,r,sleep_disorder,No,385,LSM-2,T2_older,0.6308,0.5648,0.6985
+age,r,sleep_disorder,No,385,LSM-2,T3_8h,0.5775,0.5068,0.647
+age,r,sleep_disorder,No,385,LSM-2,T4_phone,0.1603,0.0632,0.2654
+age,r,sleep_disorder,No,385,Linear,T1_ref,0.5431,0.4705,0.6182
+age,r,sleep_disorder,No,385,Linear,T2_older,0.5297,0.4533,0.6096
+age,r,sleep_disorder,No,385,Linear,T3_12h,0.5168,0.434,0.5949
+age,r,sleep_disorder,No,385,Linear,T3_16h,0.542,0.465,0.6174
+age,r,sleep_disorder,No,385,Linear,T3_8h,0.5156,0.4382,0.5911
+age,r,sleep_disorder,No,385,Linear,T4_phone,0.3882,0.2966,0.48
+age,r,sleep_disorder,No,385,XGBoost,T1_ref,0.573,0.4919,0.6491
+age,r,sleep_disorder,No,385,XGBoost,T2_older,0.566,0.4837,0.6425
+age,r,sleep_disorder,No,385,XGBoost,T3_12h,0.5431,0.4548,0.6232
+age,r,sleep_disorder,No,385,XGBoost,T3_16h,0.5698,0.488,0.6409
+age,r,sleep_disorder,No,385,XGBoost,T3_8h,0.5204,0.4344,0.597
+age,r,sleep_disorder,No,385,XGBoost,T4_phone,0.3773,0.2789,0.4742
+age,r,sleep_disorder,Yes,97,LSM-2,T1_ref,0.5239,0.3166,0.6968
+age,r,sleep_disorder,Yes,97,LSM-2,T2_older,0.4939,0.2852,0.6635
+age,r,sleep_disorder,Yes,97,LSM-2,T3_8h,0.4423,0.2484,0.6092
+age,r,sleep_disorder,Yes,97,LSM-2,T4_phone,0.2232,0.0398,0.3945
+age,r,sleep_disorder,Yes,97,Linear,T1_ref,0.5392,0.3589,0.6938
+age,r,sleep_disorder,Yes,97,Linear,T2_older,0.5469,0.3599,0.7053
+age,r,sleep_disorder,Yes,97,Linear,T3_12h,0.5044,0.3137,0.6768
+age,r,sleep_disorder,Yes,97,Linear,T3_16h,0.5336,0.3517,0.6909
+age,r,sleep_disorder,Yes,97,Linear,T3_8h,0.5281,0.337,0.6868
+age,r,sleep_disorder,Yes,97,Linear,T4_phone,0.2801,0.1117,0.417
+age,r,sleep_disorder,Yes,97,XGBoost,T1_ref,0.5215,0.3517,0.6754
+age,r,sleep_disorder,Yes,97,XGBoost,T2_older,0.4766,0.2961,0.6446
+age,r,sleep_disorder,Yes,97,XGBoost,T3_12h,0.4349,0.248,0.6164
+age,r,sleep_disorder,Yes,97,XGBoost,T3_16h,0.4578,0.2689,0.6309
+age,r,sleep_disorder,Yes,97,XGBoost,T3_8h,0.4215,0.2309,0.5965
+age,r,sleep_disorder,Yes,97,XGBoost,T4_phone,0.2196,0.0045,0.4194
+age,r,age_50,50+,241,LSM-2,T1_ref,0.4468,0.3386,0.5379
+age,r,age_50,50+,241,LSM-2,T2_older,0.4424,0.3268,0.5356
+age,r,age_50,50+,241,LSM-2,T3_8h,0.4492,0.3398,0.5364
+age,r,age_50,50+,241,LSM-2,T4_phone,0.1972,0.0769,0.3148
+age,r,age_50,50+,241,Linear,T1_ref,0.4282,0.3216,0.5219
+age,r,age_50,50+,241,Linear,T2_older,0.4202,0.3106,0.5181
+age,r,age_50,50+,241,Linear,T3_12h,0.4162,0.3037,0.5108
+age,r,age_50,50+,241,Linear,T3_16h,0.4247,0.317,0.5219
+age,r,age_50,50+,241,Linear,T3_8h,0.4039,0.2878,0.5028
+age,r,age_50,50+,241,Linear,T4_phone,0.3376,0.2279,0.4421
+age,r,age_50,50+,241,XGBoost,T1_ref,0.4228,0.3191,0.521
+age,r,age_50,50+,241,XGBoost,T2_older,0.4146,0.3117,0.5137
+age,r,age_50,50+,241,XGBoost,T3_12h,0.3995,0.2895,0.4994
+age,r,age_50,50+,241,XGBoost,T3_16h,0.4059,0.3041,0.5099
+age,r,age_50,50+,241,XGBoost,T3_8h,0.3725,0.2677,0.4701
+age,r,age_50,50+,241,XGBoost,T4_phone,0.23,0.1019,0.3611
+age,r,age_50,<50,373,LSM-2,T1_ref,0.3716,0.2685,0.4687
+age,r,age_50,<50,373,LSM-2,T2_older,0.3356,0.2275,0.4352
+age,r,age_50,<50,373,LSM-2,T3_8h,0.2236,0.1128,0.3264
+age,r,age_50,<50,373,LSM-2,T4_phone,-0.0267,-0.1282,0.0706
+age,r,age_50,<50,373,Linear,T1_ref,0.2702,0.1659,0.3666
+age,r,age_50,<50,373,Linear,T2_older,0.263,0.1567,0.3588
+age,r,age_50,<50,373,Linear,T3_12h,0.2216,0.1157,0.3221
+age,r,age_50,<50,373,Linear,T3_16h,0.2513,0.1477,0.348
+age,r,age_50,<50,373,Linear,T3_8h,0.2352,0.1272,0.3351
+age,r,age_50,<50,373,Linear,T4_phone,0.2815,0.1719,0.3831
+age,r,age_50,<50,373,XGBoost,T1_ref,0.2881,0.1799,0.3992
+age,r,age_50,<50,373,XGBoost,T2_older,0.3073,0.2044,0.4138
+age,r,age_50,<50,373,XGBoost,T3_12h,0.2683,0.1612,0.3811
+age,r,age_50,<50,373,XGBoost,T3_16h,0.2679,0.1572,0.3853
+age,r,age_50,<50,373,XGBoost,T3_8h,0.2433,0.1439,0.35
+age,r,age_50,<50,373,XGBoost,T4_phone,0.2925,0.1995,0.3882
+age,r,race,Asian,32,LSM-2,T1_ref,0.6355,0.3407,0.8308
+age,r,race,Asian,32,LSM-2,T2_older,0.6183,0.3191,0.8164
+age,r,race,Asian,32,LSM-2,T3_8h,0.5114,0.1083,0.7488
+age,r,race,Asian,32,LSM-2,T4_phone,0.0573,-0.3308,0.3921
+age,r,race,Asian,32,Linear,T1_ref,0.6474,0.4033,0.826
+age,r,race,Asian,32,Linear,T2_older,0.6336,0.3974,0.8142
+age,r,race,Asian,32,Linear,T3_12h,0.6032,0.2998,0.7895
+age,r,race,Asian,32,Linear,T3_16h,0.6349,0.3592,0.8171
+age,r,race,Asian,32,Linear,T3_8h,0.5371,0.2487,0.7285
+age,r,race,Asian,32,Linear,T4_phone,0.5903,0.2392,0.791
+age,r,race,Asian,32,XGBoost,T1_ref,0.5994,0.3217,0.7876
+age,r,race,Asian,32,XGBoost,T2_older,0.6048,0.3574,0.7871
+age,r,race,Asian,32,XGBoost,T3_12h,0.6336,0.3736,0.8146
+age,r,race,Asian,32,XGBoost,T3_16h,0.6287,0.3155,0.8196
+age,r,race,Asian,32,XGBoost,T3_8h,0.7069,0.5572,0.8458
+age,r,race,Asian,32,XGBoost,T4_phone,0.552,0.2508,0.7468
+age,r,race,Not reported,184,LSM-2,T1_ref,0.6442,0.5374,0.7306
+age,r,race,Not reported,184,LSM-2,T2_older,0.6374,0.5305,0.7261
+age,r,race,Not reported,184,LSM-2,T3_8h,0.5142,0.3952,0.6238
+age,r,race,Not reported,184,LSM-2,T4_phone,0.1871,0.0383,0.3226
+age,r,race,Not reported,184,Linear,T1_ref,0.5001,0.3735,0.6138
+age,r,race,Not reported,184,Linear,T2_older,0.5014,0.3755,0.6138
+age,r,race,Not reported,184,Linear,T3_12h,0.4846,0.3581,0.6056
+age,r,race,Not reported,184,Linear,T3_16h,0.469,0.347,0.5815
+age,r,race,Not reported,184,Linear,T3_8h,0.4686,0.3467,0.5898
+age,r,race,Not reported,184,Linear,T4_phone,0.257,0.1403,0.3753
+age,r,race,Not reported,184,XGBoost,T1_ref,0.5694,0.4475,0.6714
+age,r,race,Not reported,184,XGBoost,T2_older,0.5453,0.4145,0.655
+age,r,race,Not reported,184,XGBoost,T3_12h,0.5391,0.4049,0.6508
+age,r,race,Not reported,184,XGBoost,T3_16h,0.526,0.3859,0.6386
+age,r,race,Not reported,184,XGBoost,T3_8h,0.5034,0.3719,0.6167
+age,r,race,Not reported,184,XGBoost,T4_phone,0.2259,0.0808,0.3596
+age,r,race,White,361,LSM-2,T1_ref,0.6264,0.5489,0.6937
+age,r,race,White,361,LSM-2,T2_older,0.6092,0.5306,0.6795
+age,r,race,White,361,LSM-2,T3_8h,0.566,0.4895,0.637
+age,r,race,White,361,LSM-2,T4_phone,0.1751,0.0726,0.2807
+age,r,race,White,361,Linear,T1_ref,0.5474,0.4732,0.6165
+age,r,race,White,361,Linear,T2_older,0.5342,0.4553,0.6062
+age,r,race,White,361,Linear,T3_12h,0.5147,0.4355,0.5909
+age,r,race,White,361,Linear,T3_16h,0.5467,0.4731,0.6189
+age,r,race,White,361,Linear,T3_8h,0.5143,0.4383,0.5903
+age,r,race,White,361,Linear,T4_phone,0.3495,0.256,0.4316
+age,r,race,White,361,XGBoost,T1_ref,0.5593,0.4722,0.6363
+age,r,race,White,361,XGBoost,T2_older,0.5511,0.4668,0.6298
+age,r,race,White,361,XGBoost,T3_12h,0.5235,0.4355,0.6032
+age,r,race,White,361,XGBoost,T3_16h,0.5565,0.47,0.6336
+age,r,race,White,361,XGBoost,T3_8h,0.499,0.4159,0.5805
+age,r,race,White,361,XGBoost,T4_phone,0.3531,0.2425,0.448
+age,r,race_group,Other races,69,LSM-2,T1_ref,0.5948,0.4272,0.7351
+age,r,race_group,Other races,69,LSM-2,T2_older,0.552,0.3814,0.696
+age,r,race_group,Other races,69,LSM-2,T3_8h,0.4602,0.2444,0.6251
+age,r,race_group,Other races,69,LSM-2,T4_phone,0.071,-0.1727,0.2787
+age,r,race_group,Other races,69,Linear,T1_ref,0.4963,0.3006,0.6746
+age,r,race_group,Other races,69,Linear,T2_older,0.4935,0.3107,0.6665
+age,r,race_group,Other races,69,Linear,T3_12h,0.4732,0.2453,0.6611
+age,r,race_group,Other races,69,Linear,T3_16h,0.5069,0.3087,0.6743
+age,r,race_group,Other races,69,Linear,T3_8h,0.4137,0.1824,0.6114
+age,r,race_group,Other races,69,Linear,T4_phone,0.4533,0.2058,0.622
+age,r,race_group,Other races,69,XGBoost,T1_ref,0.486,0.2812,0.6534
+age,r,race_group,Other races,69,XGBoost,T2_older,0.4938,0.2992,0.6655
+age,r,race_group,Other races,69,XGBoost,T3_12h,0.5038,0.3152,0.6896
+age,r,race_group,Other races,69,XGBoost,T3_16h,0.5064,0.3177,0.6836
+age,r,race_group,Other races,69,XGBoost,T3_8h,0.4848,0.2945,0.6459
+age,r,race_group,Other races,69,XGBoost,T4_phone,0.424,0.2176,0.6082
+age,r,race_group,White,361,LSM-2,T1_ref,0.6264,0.5489,0.6937
+age,r,race_group,White,361,LSM-2,T2_older,0.6092,0.5306,0.6795
+age,r,race_group,White,361,LSM-2,T3_8h,0.566,0.4895,0.637
+age,r,race_group,White,361,LSM-2,T4_phone,0.1751,0.0726,0.2807
+age,r,race_group,White,361,Linear,T1_ref,0.5474,0.4732,0.6165
+age,r,race_group,White,361,Linear,T2_older,0.5342,0.4553,0.6062
+age,r,race_group,White,361,Linear,T3_12h,0.5147,0.4355,0.5909
+age,r,race_group,White,361,Linear,T3_16h,0.5467,0.4731,0.6189
+age,r,race_group,White,361,Linear,T3_8h,0.5143,0.4383,0.5903
+age,r,race_group,White,361,Linear,T4_phone,0.3495,0.256,0.4316
+age,r,race_group,White,361,XGBoost,T1_ref,0.5593,0.4722,0.6363
+age,r,race_group,White,361,XGBoost,T2_older,0.5511,0.4668,0.6298
+age,r,race_group,White,361,XGBoost,T3_12h,0.5235,0.4355,0.6032
+age,r,race_group,White,361,XGBoost,T3_16h,0.5565,0.47,0.6336
+age,r,race_group,White,361,XGBoost,T3_8h,0.499,0.4159,0.5805
+age,r,race_group,White,361,XGBoost,T4_phone,0.3531,0.2425,0.448

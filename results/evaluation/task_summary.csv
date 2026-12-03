@@ -1,0 +1,4 @@
+Task,Metric,Demographics only (Linear / XGBoost),With wearables (Linear / XGBoost / LSM-2),Wearables add (Linear),Wearables add (XGBoost),Wearables add (LSM-2),Meaningful wearable signal?
+Age,Pearson r,-0.02 / 0.07,0.55 / 0.58 / 0.64,+0.57 (0.48; 0.66),+0.51 (0.41; 0.60),+0.66 (0.58; 0.75),Yes
+Sleep disorder,AUPRC,0.38 / 0.37,0.39 / 0.37 / 0.40,+0.01 (-0.06; 0.07),-0.00 (-0.08; 0.08),+0.02 (-0.03; 0.07),No
+Systolic BP,Pearson r,0.34 / 0.20,0.24 / 0.26 / 0.32,-0.10 (-0.28; 0.06),+0.06 (-0.05; 0.17),-0.02 (-0.11; 0.05),No

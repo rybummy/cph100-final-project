@@ -1,0 +1,32 @@
+check,condition,measured,target,result,note
+"same (user, date) rows in every condition",all,1049422,identical,pass,
+phone channels unchanged (phone step hours per day),all,identical,identical,pass,
+load_day reproduces spec metrics,all,0 mismatches / 1350 day-conditions,0,pass,
+spec rebuild of shard 0 is identical,all,"355,158 rows",identical,pass,
+T1_ref hourly = released daily_hourly_hf (values),T1_ref,"100.0000% of 20,000 rows",100%,pass,0 of our rows absent from release
+T1_ref hourly = released daily_hourly_hf (mask),T1_ref,"100.0000% of 20,000 rows",100%,pass,
+recomputed non-wear <= 720 on T1_ref days (stored: all <= 720),T1_ref,99.83%,>= 99%,pass,
+HR hours/day lost to charging gaps,T2a_charge,2.26,2.43 +/- 0.5,pass,
+hour-of-day HR kept share vs Gen 0-3 / Series 6+ ratio (corr.),T2a_charge,1.0,>= 0.9,pass,max |diff| 0.001
+hour-of-day HR profile vs real Gen 0-3 profile (corr.),T2a_charge,1.0,>= 0.9,pass,
+days with sleep data,T2b_nosleep,0.00%,0%,pass,
+days with sleep data,T2_older,0.00%,0%,pass,
+HR minutes per HR hour,T2c_sparsehr,10.01,10.021 +/- 5%,pass,T1_ref 12.32
+HR minutes per HR hour,T2_older,10.0,10.021 +/- 5%,pass,T1_ref 12.32
+hour-of-day HR profile vs real wear-mask library (corr.),T3_16h,0.993,>= 0.9,pass,
+achieved HR hours/day (nominal tier),T3_16h,13.49,16,report,remove-only: masks cannot add hours a person did not have
+hour-of-day HR profile vs real wear-mask library (corr.),T3_12h,0.999,>= 0.9,pass,
+achieved HR hours/day (nominal tier),T3_12h,10.27,12,report,remove-only: masks cannot add hours a person did not have
+hour-of-day HR profile vs real wear-mask library (corr.),T3_8h,0.996,>= 0.9,pass,
+achieved HR hours/day (nominal tier),T3_8h,6.64,8,report,remove-only: masks cannot add hours a person did not have
+days with any watch-derived data,T4_phone,0.00%,0%,pass,
+days passing <= 720 min non-wear after degradation,T1_ref,99.8%,-,report,people with >= 1 such day: 100.0%
+days passing <= 720 min non-wear after degradation,T2_older,95.8%,-,report,people with >= 1 such day: 100.0%
+days passing <= 720 min non-wear after degradation,T2a_charge,95.9%,-,report,people with >= 1 such day: 100.0%
+days passing <= 720 min non-wear after degradation,T2b_nosleep,99.8%,-,report,people with >= 1 such day: 100.0%
+days passing <= 720 min non-wear after degradation,T2c_sparsehr,99.8%,-,report,people with >= 1 such day: 100.0%
+days passing <= 720 min non-wear after degradation,T3_16h,88.2%,-,report,people with >= 1 such day: 99.9%
+days passing <= 720 min non-wear after degradation,T3_12h,61.0%,-,report,people with >= 1 such day: 98.7%
+days passing <= 720 min non-wear after degradation,T3_8h,22.0%,-,report,people with >= 1 such day: 87.4%
+days passing <= 720 min non-wear after degradation,T4_phone,4.8%,-,report,people with >= 1 such day: 55.5%
+evict + rebuild T1_ref hourly gives identical content,T1_ref,8316a7043d5b,8316a7043d5b,pass,"md5 over values, mask, ids, non-wear"

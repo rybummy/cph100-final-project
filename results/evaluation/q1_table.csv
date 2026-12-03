@@ -1,0 +1,8 @@
+Tier,What's removed,Age r (Linear),Age r (XGBoost),Age r (LSM-2),Wearable value lost (Linear),Wearable value lost (XGBoost),Wearable value lost (LSM-2),CI excludes 0
+Untouched,-,0.55,0.58,0.64,-,-,-,
+Older watch,"Charging gaps, sleep data, some heart rate",0.54,0.57,0.63,2%,2%,3%,no
+~16 h wear,Watch hours cut to ~16 h/day,0.54,0.56,not run,1%,3%,not run,no
+~12 h wear,Watch hours cut to ~12 h/day,0.52,0.54,not run,5%,7%,not run,yes
+~8 h wear,Watch hours cut to ~8 h/day,0.51,0.52,0.56,7%,12%,13%,yes
+Phone only,All watch data,0.36,0.34,0.19,34%,47%,68%,yes
+Demographics only,No wearable data,-0.02,0.07,-0.02,100%,100%,100%,

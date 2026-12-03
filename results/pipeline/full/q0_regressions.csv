@@ -1,0 +1,19 @@
+term,coef,ci_low,ci_high,p,outcome,n
+Intercept,1.535,1.297,1.773,0.0,log_n_days,3701
+C(tier)[T.T1 Apple Watch],1.752,1.571,1.932,0.0,log_n_days,3701
+C(sex)[T.Male],-0.547,-0.725,-0.369,0.0,log_n_days,3701
+C(age_group)[T.60+],0.974,0.759,1.188,0.0,log_n_days,3701
+C(age_group)[T.<40],-0.847,-1.009,-0.686,0.0,log_n_days,3701
+C(education)[T.college grad+],-0.013,-0.17,0.144,0.873,log_n_days,3701
+Intercept,48.366,42.751,53.982,0.0,pct_span_with_data,3701
+C(tier)[T.T1 Apple Watch],-3.817,-8.792,1.158,0.133,pct_span_with_data,3701
+C(sex)[T.Male],6.657,3.821,9.493,0.0,pct_span_with_data,3701
+C(age_group)[T.60+],-3.343,-6.607,-0.078,0.045,pct_span_with_data,3701
+C(age_group)[T.<40],9.989,7.223,12.754,0.0,pct_span_with_data,3701
+C(education)[T.college grad+],-3.047,-5.644,-0.449,0.022,pct_span_with_data,3701
+Intercept,16.209,15.232,17.186,0.0,pct_channel_hours_obs,3701
+C(tier)[T.T1 Apple Watch],22.16,21.477,22.843,0.0,pct_channel_hours_obs,3701
+C(sex)[T.Male],0.598,-0.193,1.39,0.138,pct_channel_hours_obs,3701
+C(age_group)[T.60+],1.582,0.581,2.582,0.002,pct_channel_hours_obs,3701
+C(age_group)[T.<40],-1.848,-2.552,-1.144,0.0,pct_channel_hours_obs,3701
+C(education)[T.college grad+],0.525,-0.184,1.235,0.147,pct_channel_hours_obs,3701

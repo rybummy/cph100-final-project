@@ -1,0 +1,13 @@
+group,grouping,n,kept_all,kept_10h
+Female,sex,1178,70.8,60.1
+Male,sex,4425,59.9,53.9
+40-59,age_group,2124,68.1,58.6
+60+,age_group,1012,79.2,70.8
+<40,age_group,2804,53.1,45.8
+< college grad,education,2479,65.9,60.3
+college grad+,education,1283,70.8,63.4
+Morbid Obesity,bmi_cat,208,70.2,64.9
+Normal weight,bmi_cat,1716,63.1,55.2
+Obesity,bmi_cat,1228,61.8,55.5
+Overweight,bmi_cat,1961,60.7,54.4
+Underweight,bmi_cat,247,58.3,50.6

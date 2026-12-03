@@ -1,0 +1,8 @@
+row,All OpenMHC participants,Valid age or sleep label,Model cohort (reference)
+N,11894,5780,1971
+Women (%),20.4,19.7,24.5
+Age 50+ (%),27.7,27.8,38.7
+White (%),46.7,53.3,58.0
+Race not reported (%),43.6,36.4,31.7
+Sleep disorder (%; among valid sleep labels),n/a,15.7,21.2
+Train / validation / test,,3439 / 607 / 1734,1150 / 207 / 614

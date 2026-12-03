@@ -1,0 +1,7 @@
+features,task,model,comparison,diff,ci_low,ci_high
+all_days,sleep_disorder,Logistic/Linear,Apple Watch minus phone-only,0.264,0.168,0.364
+all_days,sleep_disorder,XGBoost,Apple Watch minus phone-only,0.212,0.1,0.325
+all_days,age,Logistic/Linear,Apple Watch minus phone-only,-1.656,-2.755,-0.579
+all_days,age,XGBoost,Apple Watch minus phone-only,-1.675,-2.674,-0.722
+all_days,systolic_bp,Logistic/Linear,Apple Watch minus phone-only,-0.466,-2.239,1.217
+all_days,systolic_bp,XGBoost,Apple Watch minus phone-only,-0.863,-2.558,0.752

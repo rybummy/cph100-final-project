@@ -1,0 +1,28 @@
+cohort,N,variable,level,n,pct
+All OpenMHC,11894,Sex,Men,8197,68.9
+All OpenMHC,11894,Sex,Women,2432,20.4
+All OpenMHC,11894,Sex,Not reported,1265,10.6
+All OpenMHC,11894,Age,< 30,2996,25.2
+All OpenMHC,11894,Age,30–49,5603,47.1
+All OpenMHC,11894,Age,50+,3295,27.7
+All OpenMHC,11894,Race,White,5552,46.7
+All OpenMHC,11894,Race,Other races,1156,9.7
+All OpenMHC,11894,Race,Not reported,5186,43.6
+Valid label,5780,Sex,Men,4339,75.1
+Valid label,5780,Sex,Women,1141,19.7
+Valid label,5780,Sex,Not reported,300,5.2
+Valid label,5780,Age,< 30,1305,22.6
+Valid label,5780,Age,30–49,2866,49.6
+Valid label,5780,Age,50+,1609,27.8
+Valid label,5780,Race,White,3079,53.3
+Valid label,5780,Race,Other races,598,10.3
+Valid label,5780,Race,Not reported,2103,36.4
+Model cohort,1971,Sex,Men,1380,70.0
+Model cohort,1971,Sex,Women,483,24.5
+Model cohort,1971,Sex,Not reported,108,5.5
+Model cohort,1971,Age,< 30,339,17.2
+Model cohort,1971,Age,30–49,870,44.1
+Model cohort,1971,Age,50+,762,38.7
+Model cohort,1971,Race,White,1143,58.0
+Model cohort,1971,Race,Other races,203,10.3
+Model cohort,1971,Race,Not reported,625,31.7

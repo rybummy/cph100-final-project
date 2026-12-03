@@ -1,0 +1,119 @@
+{
+  "seed": 2026,
+  "git_sha": "106b075",
+  "conditions": {
+    "T1_ref": "unchanged (identity through the same code)",
+    "T2_older": "charge_gap + no_sleep + sparse_hr",
+    "T2a_charge": "charge_gap only",
+    "T2b_nosleep": "no_sleep only",
+    "T2c_sparsehr": "sparse_hr only",
+    "T3_16h": "real wear mask, ~16 h tier",
+    "T3_12h": "real wear mask, ~12 h tier",
+    "T3_8h": "real wear mask, ~8 h tier",
+    "T4_phone": "watch-derived channels 3-18 removed",
+    "floor": "demographics only: no data generated"
+  },
+  "reference_cohort": {
+    "valid_label_any_of": [
+      "valid_age",
+      "valid_sleep_diagnosis1"
+    ],
+    "min_retained_days": 7,
+    "min_median_hr_hours": 14,
+    "min_phone_day_share": 0.5,
+    "retained_day": "a (user, date) row of the released processed/daily_hourly_hf (OpenMHC's own day filter; all rows have stored non-wear <= 720 min)",
+    "shard_size": 100,
+    "_source": "docs/DEGRADATION_PLAN.md section 7"
+  },
+  "charge_gap": {
+    "p_drop_by_hour": [
+      0.3016,
+      0.3708,
+      0.4092,
+      0.4296,
+      0.4297,
+      0.3829,
+      0.279,
+      0.1952,
+      0.1337,
+      0.0878,
+      0.061,
+      0.0465,
+      0.0371,
+      0.0294,
+      0.0276,
+      0.0242,
+      0.0233,
+      0.0258,
+      0.0278,
+      0.0316,
+      0.0383,
+      0.063,
+      0.1139,
+      0.2034
+    ],
+    "applies_to_channels": "3-18 (watch-derived), dropped hours set to 0",
+    "expected_hr_hours_loss": 2.43,
+    "_source": "p = 1 - cov_old(h)/cov_new(h) from results/q0/full/tables/06_hour_of_day_profiles.csv (Gen 0-3 (2015-17) vs Series 6+/SE/Ultra (2020+)); expected loss from 06_channel_coverage_by_generation.csv"
+  },
+  "no_sleep": {
+    "rule": "sleep channels 7-8 set to NaN on every day",
+    "sleep_day_rate_old_vs_new": [
+      42.9,
+      77.7
+    ],
+    "_source": "README tier definition; rates from 06_channel_coverage_by_generation.csv (reported, not used)"
+  },
+  "sparse_hr": {
+    "keep_rate": 0.8098,
+    "density_by_generation": [
+      {
+        "gen": "Gen 0-3 (2015-17)",
+        "participants": 834,
+        "median": 10.021,
+        "mean": 10.037,
+        "days": 387585
+      },
+      {
+        "gen": "Series 4-5 (2018-19)",
+        "participants": 966,
+        "median": 11.196,
+        "mean": 11.375,
+        "days": 473352
+      },
+      {
+        "gen": "Series 6+/SE/Ultra (2020+)",
+        "participants": 643,
+        "median": 12.375,
+        "mean": 12.557,
+        "days": 351973
+      },
+      {
+        "gen": "Unknown",
+        "participants": 6267,
+        "median": 7.0,
+        "mean": 7.388,
+        "days": 205166
+      }
+    ],
+    "include_in_main_results": true,
+    "_source": "median over participants of (HR minutes / HR hours) per day-level watch generation, from person_days.parquet; also results/degradation/params.json only"
+  },
+  "wear_mask": {
+    "library": "~/.cache/openmhc/derived/full/wear_mask_library.parquet (tiers ~8 h, ~12 h, ~16 h; sampled per day with weight = days)",
+    "applies_to_channels": "3-18; hours outside the mask set to 0",
+    "_source": "notebooks/06_device_tiers.ipynb; hour profiles in 06_wear_mask_hour_profiles.csv"
+  },
+  "phone_only": {
+    "rule": "channels 3-18 set to NaN on every day",
+    "keep_phone_sleep": false
+  },
+  "nonwear_rule": {
+    "rule": "minutes in runs of > 30 min with no non-zero value on channels 0,1,3,4,5,6",
+    "agreement_with_stored_nonwear_vector": "exact on 98.6% of 3,000 random days; |total error| > 14 min on 0.7%"
+  },
+  "hourly_rules": {
+    "rule": "HR 0 -> NaN; channels 0,1,3,4,6 all-zero day -> NaN; per sleep channel, 0 < minutes>0 < 180 -> zeros NaN; sum ch 0-4, mean ch 5-6, any>0 ch 7-18; mask 1 = hour has no non-NaN minute; values 0 where missing",
+    "agreement_with_release": "verified exactly on 1,500 random released rows (sleep) and 300 rows (all channels); rechecked on materialized T1_ref, see validation.csv"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checkpoint": "hf://MyHeartCounts/openmhc-lsm2-daily@aacb09cf634ad78977b8263e49cb70ebb677751f",
+  "conditions": [
+    "T1_ref",
+    "T2_older",
+    "T3_8h",
+    "T4_phone"
+  ],
+  "bootstrap_B": 1000,
+  "days_per_person_cap": 30,
+  "people_embedded": 1971,
+  "median_days_per_person": 30.0,
+  "min_days_per_person": 7
+}

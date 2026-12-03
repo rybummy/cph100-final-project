@@ -1,0 +1,18 @@
+group,grouping,n,n_days,pct_span_with_data,pct_channel_hours_obs,channels_per_day,watch_hours_per_day
+T0 phone-only,tier,668,2.0,33.3,15.8,3.0,0.0
+T1 Apple Watch,tier,5273,6.0,53.8,35.3,7.0,24.0
+Female,sex,1178,10.0,38.5,34.9,7.0,24.0
+Male,sex,4425,4.0,60.0,34.9,7.0,24.0
+40-59,age_group,2124,7.0,43.8,35.1,7.0,24.0
+60+,age_group,1012,23.0,38.6,35.5,7.0,24.0
+<40,age_group,2804,3.0,68.7,34.7,7.0,24.0
+Morbid Obesity,bmi_cat,208,9.0,48.9,35.0,7.0,24.0
+Normal weight,bmi_cat,1716,5.0,52.8,34.9,7.0,24.0
+Obesity,bmi_cat,1228,5.0,58.3,35.0,7.0,24.0
+Overweight,bmi_cat,1961,5.0,55.7,34.9,7.0,24.0
+Underweight,bmi_cat,247,4.0,62.5,34.7,7.0,24.0
+< college grad,education,2479,6.0,50.0,35.1,7.0,24.0
+college grad+,education,1283,8.0,41.0,35.2,7.0,24.0
+HK,country,35,6.0,21.1,34.6,7.0,24.0
+UK,country,425,13.0,37.1,35.5,7.1,24.0
+US,country,2702,9.0,42.9,35.5,7.0,24.0

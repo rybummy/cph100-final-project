@@ -1,0 +1,11 @@
+{
+  "bootstrap_B": 1000,
+  "t1_feature_agreement_with_release": 1.0,
+  "n_train": {
+    "age": 12280,
+    "sleep_disorder": 9640,
+    "systolic_bp": 4720
+  },
+  "gradient_boosting": "XGBoost",
+  "seconds": 143
+}
